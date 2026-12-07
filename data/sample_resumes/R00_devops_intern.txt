@@ -1,0 +1,11 @@
+Ananya Khan
+Bangalore, India
+
+Final-year B.Tech student, looking for an internship. I automate infrastructure and deployments.
+Open to remote or on-site roles.
+
+Skills: k8s, Terraform, AWS, Bash, Golang
+
+Projects:
+- Built a college project using k8s and Terraform.
+- Hackathon finalist.

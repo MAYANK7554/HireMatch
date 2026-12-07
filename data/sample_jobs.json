@@ -1,0 +1,1352 @@
+[
+ {
+  "job_id": "J0000",
+  "title": "Backend Engineer II",
+  "company": "Saffron Systems",
+  "location": "Remote (India)",
+  "remote": true,
+  "level_hint": "",
+  "description": "Saffron Systems is hiring a Backend Engineer II. You will design and build REST APIs that handle millions of requests a day, work with product and frontend teams to ship features quickly, and improve the performance and reliability of our core services.\n\nWhat we're looking for:\n- Java\n- Microservices\n- MongoDB\nYou have 2-4 years of experience building production systems.\n\nNice to have:\n- Docker\n- System Design\n\nThis role is fully remote within India."
+ },
+ {
+  "job_id": "J0001",
+  "title": "Web Engineer - Frontend",
+  "company": "Saffron Systems",
+  "location": "Remote (India)",
+  "remote": true,
+  "level_hint": "",
+  "description": "Saffron Systems is hiring a Web Engineer - Frontend. You will turn Figma designs into pixel-perfect, responsive pages, build fast, accessible user interfaces for our web app, and work closely with designers and backend engineers.\n\nWhat we're looking for:\n- CSS\n- Vue\n- React\n- JavaScript\nYou have 2-4 years of experience building production systems.\n\nNice to have:\n- GraphQL\n- Jest\n\nThis role is fully remote within India."
+ },
+ {
+  "job_id": "J0002",
+  "title": "MERN Stack Intern",
+  "company": "Kitepath Labs",
+  "location": "Hyderabad",
+  "remote": false,
+  "level_hint": "",
+  "description": "Kitepath Labs is hiring a MERN Stack Intern. You will build web apps end to end with React and Node, own product features from database schema to UI, and ship features across the frontend and backend.\n\nWhat we're looking for:\n- REST APIs\n- JavaScript\n- React\n- MongoDB\n- TypeScript\nThis is a 6-month internship for students in their final years. Freshers welcome.\n\nNice to have:\n- Next.js\n- Redis\n\nThis role is based in our Hyderabad office."
+ },
+ {
+  "job_id": "J0003",
+  "title": "Data Analyst Intern",
+  "company": "Saffron Systems",
+  "location": "Remote (India)",
+  "remote": true,
+  "level_hint": "",
+  "description": "Saffron Systems is hiring a Data Analyst Intern. You will define and track key product metrics, build dashboards that leadership uses every week, and dig into data to answer business questions.\n\nWhat we're looking for:\n- Data Visualization\n- Python\n- Power BI\nThis is a 6-month internship for students in their final years. Freshers welcome.\n\nNice to have:\n- A/B testing\n- Spark\n\nThis role is fully remote within India."
+ },
+ {
+  "job_id": "J0004",
+  "title": "Data Scientist II",
+  "company": "Zestbyte",
+  "location": "Gurgaon, India",
+  "remote": false,
+  "level_hint": "",
+  "description": "Zestbyte is hiring a Data Scientist II. You will build predictive models for churn, pricing and demand, explore large datasets to find patterns, and take models from notebook to production with engineers.\n\nWhat we're looking for:\n- Machine Learning\n- Deep Learning\n- scikit-learn\n- Pandas\n- SQL\nYou have 2-4 years of experience building production systems.\n\nNice to have:\n- Spark\n\nThis role is based in our Gurgaon office."
+ },
+ {
+  "job_id": "J0005",
+  "title": "Senior MLOps Engineer",
+  "company": "Pinecrest Tech",
+  "location": "Gurugram, Haryana",
+  "remote": false,
+  "level_hint": "",
+  "description": "Pinecrest Tech is hiring a Senior MLOps Engineer. You will optimise model latency and serving cost, work with data scientists to productionise research, and build pipelines that take models to production.\n\nWhat we're looking for:\n- Machine Learning\n- Docker\n- Deep Learning\n- Python\n- PyTorch\nYou have 5+ years of experience and have led projects end to end.\n\nNice to have:\n- AWS\n\nThis role is based in our Gurugram office."
+ },
+ {
+  "job_id": "J0006",
+  "title": "Senior LLM Engineer",
+  "company": "Norvale",
+  "location": "New Delhi",
+  "remote": false,
+  "level_hint": "",
+  "description": "Norvale is hiring a Senior LLM Engineer. You will build LLM-powered agents that use tools and remember context, design retrieval pipelines over large document collections, and evaluate and improve the quality of model outputs.\n\nWhat we're looking for:\n- LLMs\n- Prompt Engineering\n- Vector Databases\nYou have 5+ years of experience and have led projects end to end.\n\nNice to have:\n- Docker\n\nThis role is based in our New Delhi office."
+ },
+ {
+  "job_id": "J0007",
+  "title": "Data Engineer II",
+  "company": "Zestbyte",
+  "location": "Pune, Maharashtra",
+  "remote": false,
+  "level_hint": "",
+  "description": "Zestbyte is hiring a Data Engineer II. You will build and maintain reliable data pipelines, process billions of events with Spark and Kafka, and model data in our warehouse for analytics teams.\n\nWhat we're looking for:\n- Kafka\n- Spark\n- Python\n- SQL\nYou have 2-4 years of experience building production systems.\n\nNice to have:\n- AWS\n- GCP\n\nThis role is based in our Pune office."
+ },
+ {
+  "job_id": "J0008",
+  "title": "Senior Site Reliability Engineer",
+  "company": "Vantor",
+  "location": "Gurgaon, India",
+  "remote": false,
+  "level_hint": "",
+  "description": "Vantor is hiring a Senior Site Reliability Engineer. You will cut cloud costs without hurting reliability, manage cloud infrastructure as code, and keep production up with monitoring and on-call.\n\nWhat we're looking for:\n- Docker\n- Bash\n- Kubernetes\n- Linux\n- CI/CD\nYou have 5+ years of experience and have led projects end to end.\n\nNice to have:\n- Azure\n\nThis role is based in our Gurgaon office."
+ },
+ {
+  "job_id": "J0009",
+  "title": "Senior Android Engineer",
+  "company": "Saffron Systems",
+  "location": "Pune, Maharashtra",
+  "remote": false,
+  "level_hint": "",
+  "description": "Saffron Systems is hiring a Senior Android Engineer. You will publish releases to the Play Store, work with designers on smooth mobile experiences, and build and ship features in our mobile app.\n\nWhat we're looking for:\n- Android\n- React Native\n- Java\n- Kotlin\n- Flutter\nYou have 5+ years of experience and have led projects end to end.\n\nNice to have:\n- REST APIs\n\nThis role is based in our Pune office."
+ },
+ {
+  "job_id": "J0010",
+  "title": "Automation Tester",
+  "company": "Pinecrest Tech",
+  "location": "Mumbai, Maharashtra",
+  "remote": false,
+  "level_hint": "",
+  "description": "Pinecrest Tech is hiring a Automation Tester. You will find and report bugs before release, write automated test suites for web and API, and own release quality for a product area.\n\nWhat we're looking for:\n- Manual Testing\n- Java\n- Unit testing\n- Test Automation\n- Python\nWe're looking for freshers or people with 0-1 years of experience.\n\nNice to have:\n- CI/CD\n\nThis role is based in our Mumbai office."
+ },
+ {
+  "job_id": "J0011",
+  "title": "Cyber Security Intern",
+  "company": "Kitepath Labs",
+  "location": "New Delhi",
+  "remote": false,
+  "level_hint": "",
+  "description": "Kitepath Labs is hiring a Cyber Security Intern. You will harden our cloud and network setup, train engineers on secure coding, and run penetration tests on our apps.\n\nWhat we're looking for:\n- Network Security\n- Python\n- Penetration Testing\nThis is a 6-month internship for students in their final years. Freshers welcome.\n\nNice to have:\n- AWS\n\nThis role is based in our New Delhi office."
+ },
+ {
+  "job_id": "J0012",
+  "title": "Product Designer",
+  "company": "Tidewell",
+  "location": "Remote (India)",
+  "remote": true,
+  "level_hint": "",
+  "description": "Tidewell is hiring a Product Designer. You will work with PMs and engineers from idea to launch, maintain our design system, and design flows and screens for our app.\n\nWhat we're looking for:\n- UI/UX\n- Figma\n- User Research\n- Prototyping\nWe're looking for freshers or people with 0-1 years of experience.\n\nNice to have:\n- CSS\n- Agile\n\nThis role is fully remote within India."
+ },
+ {
+  "job_id": "J0013",
+  "title": "Product Manager - Growth",
+  "company": "Fernhill Digital",
+  "location": "Gurugram, Haryana",
+  "remote": false,
+  "level_hint": "",
+  "description": "Fernhill Digital is hiring a Product Manager - Growth. You will talk to users and turn problems into specs, track metrics and decide what to build next, and work with engineering and design to ship.\n\nWhat we're looking for:\n- Agile\n- User Research\n- Product Management\nYou have 2-4 years of experience building production systems.\n\nNice to have:\n- Figma\n- A/B testing\n\nThis role is based in our Gurugram office."
+ },
+ {
+  "job_id": "J0014",
+  "title": "Backend Engineer",
+  "company": "Zestbyte",
+  "location": "Chennai, Tamil Nadu",
+  "remote": false,
+  "level_hint": "",
+  "description": "Zestbyte is hiring a Backend Engineer. You will own backend services end to end, from design to production, work with product and frontend teams to ship features quickly, and design and build REST APIs that handle millions of requests a day.\n\nWhat we're looking for:\n- Java\n- SQL\n- Node.js\nWe're looking for freshers or people with 0-1 years of experience.\n\nNice to have:\n- Kubernetes\n- System Design\n\nThis role is based in our Chennai office."
+ },
+ {
+  "job_id": "J0015",
+  "title": "UI Engineering Intern",
+  "company": "Sundial Health",
+  "location": "Remote (India)",
+  "remote": true,
+  "level_hint": "",
+  "description": "Sundial Health is hiring a UI Engineering Intern. You will own the frontend architecture and component library, build fast, accessible user interfaces for our web app, and work closely with designers and backend engineers.\n\nWhat we're looking for:\n- Vue\n- Next.js\n- Angular\n- CSS\nThis is a 6-month internship for students in their final years. Freshers welcome.\n\nNice to have:\n- Jest\n- Figma\n\nThis role is fully remote within India."
+ },
+ {
+  "job_id": "J0016",
+  "title": "Full Stack Engineer II",
+  "company": "Hollowpine",
+  "location": "Hyderabad, Telangana",
+  "remote": false,
+  "level_hint": "",
+  "description": "Hollowpine is hiring a Full Stack Engineer II. You will ship features across the frontend and backend, own product features from database schema to UI, and move fast in a small product team.\n\nWhat we're looking for:\n- Express\n- React\n- JavaScript\n- SQL\nYou have 2-4 years of experience building production systems.\n\nNice to have:\n- Docker\n\nThis role is based in our Hyderabad office."
+ },
+ {
+  "job_id": "J0017",
+  "title": "Business Analyst",
+  "company": "Norvale",
+  "location": "New Delhi",
+  "remote": false,
+  "level_hint": "",
+  "description": "Norvale is hiring a Business Analyst. You will present findings clearly to non-technical teams, build dashboards that leadership uses every week, and dig into data to answer business questions.\n\nWhat we're looking for:\n- Statistics\n- Python\n- Excel\n- Data Visualization\nWe're looking for freshers or people with 0-1 years of experience.\n\nNice to have:\n- Spark\n\nThis role is based in our New Delhi office."
+ },
+ {
+  "job_id": "J0018",
+  "title": "Associate Data Scientist",
+  "company": "Ambergate",
+  "location": "Gurugram, Haryana",
+  "remote": false,
+  "level_hint": "",
+  "description": "Ambergate is hiring a Associate Data Scientist. You will build predictive models for churn, pricing and demand, explore large datasets to find patterns, and run experiments and turn results into product decisions.\n\nWhat we're looking for:\n- Python\n- Deep Learning\n- Pandas\n- Machine Learning\n- Statistics\nWe're looking for freshers or people with 0-1 years of experience.\n\nNice to have:\n- PyTorch\n- TensorFlow\n\nThis role is based in our Gurugram office."
+ },
+ {
+  "job_id": "J0019",
+  "title": "Junior ML Engineer",
+  "company": "Quillstack",
+  "location": "Pune, Maharashtra",
+  "remote": false,
+  "level_hint": "",
+  "description": "Quillstack is hiring a Junior ML Engineer. You will optimise model latency and serving cost, work with data scientists to productionise research, and train, deploy and monitor deep learning models.\n\nWhat we're looking for:\n- TensorFlow\n- Python\n- Deep Learning\nWe're looking for freshers or people with 0-1 years of experience.\n\nNice to have:\n- Spark\n\nThis role is based in our Pune office."
+ },
+ {
+  "job_id": "J0020",
+  "title": "LLM Engineer - Search & Agents",
+  "company": "Lumora",
+  "location": "Remote (India)",
+  "remote": true,
+  "level_hint": "",
+  "description": "Lumora is hiring a LLM Engineer - Search & Agents. You will evaluate and improve the quality of model outputs, build LLM-powered agents that use tools and remember context, and design retrieval pipelines over large document collections.\n\nWhat we're looking for:\n- LLMs\n- Embeddings\n- Semantic Search\nYou have 2-4 years of experience building production systems.\n\nNice to have:\n- Recommender Systems\n- Docker\n\nThis role is fully remote within India."
+ },
+ {
+  "job_id": "J0021",
+  "title": "Data Engineering Intern",
+  "company": "Norvale",
+  "location": "Mumbai, Maharashtra",
+  "remote": false,
+  "level_hint": "",
+  "description": "Norvale is hiring a Data Engineering Intern. You will process billions of events with Spark and Kafka, model data in our warehouse for analytics teams, and build and maintain reliable data pipelines.\n\nWhat we're looking for:\n- SQL\n- ETL\n- Python\n- Kafka\n- Airflow\nThis is a 6-month internship for students in their final years. Freshers welcome.\n\nNice to have:\n- AWS\n- Docker\n\nThis role is based in our Mumbai office."
+ },
+ {
+  "job_id": "J0022",
+  "title": "Senior DevOps Engineer",
+  "company": "Juniper Arc",
+  "location": "Remote (India)",
+  "remote": true,
+  "level_hint": "",
+  "description": "Juniper Arc is hiring a Senior DevOps Engineer. You will cut cloud costs without hurting reliability, manage cloud infrastructure as code, and keep production up with monitoring and on-call.\n\nWhat we're looking for:\n- Bash\n- Terraform\n- CI/CD\n- Docker\n- AWS\nYou have 5+ years of experience and have led projects end to end.\n\nNice to have:\n- GCP\n\nThis role is fully remote within India."
+ },
+ {
+  "job_id": "J0023",
+  "title": "Android Engineer",
+  "company": "Orbitly",
+  "location": "Mumbai, Maharashtra",
+  "remote": false,
+  "level_hint": "",
+  "description": "Orbitly is hiring a Android Engineer. You will work with designers on smooth mobile experiences, improve app performance and crash rates, and build and ship features in our mobile app.\n\nWhat we're looking for:\n- Android\n- Flutter\n- React Native\n- Kotlin\n- Java\nYou have 2-4 years of experience building production systems.\n\nNice to have:\n- Git\n\nThis role is based in our Mumbai office."
+ },
+ {
+  "job_id": "J0024",
+  "title": "Software Test Engineer",
+  "company": "Norvale",
+  "location": "Mumbai",
+  "remote": false,
+  "level_hint": "",
+  "description": "Norvale is hiring a Software Test Engineer. You will set up testing in our CI pipeline, write automated test suites for web and API, and find and report bugs before release.\n\nWhat we're looking for:\n- Manual Testing\n- Python\n- Java\n- Unit testing\nWe're looking for freshers or people with 0-1 years of experience.\n\nNice to have:\n- CI/CD\n- Agile\n\nThis role is based in our Mumbai office."
+ },
+ {
+  "job_id": "J0025",
+  "title": "Cyber Security Intern",
+  "company": "Ambergate",
+  "location": "Hyderabad",
+  "remote": false,
+  "level_hint": "",
+  "description": "Ambergate is hiring a Cyber Security Intern. You will monitor and respond to security alerts, harden our cloud and network setup, and train engineers on secure coding.\n\nWhat we're looking for:\n- Network Security\n- Linux\n- SIEM\n- Python\n- Penetration Testing\nThis is a 6-month internship for students in their final years. Freshers welcome.\n\nNice to have:\n- Bash\n\nThis role is based in our Hyderabad office."
+ },
+ {
+  "job_id": "J0026",
+  "title": "Junior UX Designer",
+  "company": "Fernhill Digital",
+  "location": "Remote (India)",
+  "remote": true,
+  "level_hint": "",
+  "description": "Fernhill Digital is hiring a Junior UX Designer. You will maintain our design system, work with PMs and engineers from idea to launch, and design flows and screens for our app.\n\nWhat we're looking for:\n- Figma\n- User Research\n- UI/UX\n- Prototyping\nWe're looking for freshers or people with 0-1 years of experience.\n\nNice to have:\n- CSS\n- Agile\n\nThis role is fully remote within India."
+ },
+ {
+  "job_id": "J0027",
+  "title": "APM Intern",
+  "company": "Mosaic Grid",
+  "location": "Mumbai, Maharashtra",
+  "remote": false,
+  "level_hint": "",
+  "description": "Mosaic Grid is hiring a APM Intern. You will track metrics and decide what to build next, work with engineering and design to ship, and own the roadmap for a product area.\n\nWhat we're looking for:\n- Product Management\n- SQL\n- Agile\n- User Research\n- Communication skills\nThis is a 6-month internship for students in their final years. Freshers welcome.\n\nNice to have:\n- A/B testing\n- Figma\n\nThis role is based in our Mumbai office."
+ },
+ {
+  "job_id": "J0028",
+  "title": "Software Engineer, Platform APIs",
+  "company": "Vantor",
+  "location": "Noida, Uttar Pradesh",
+  "remote": false,
+  "level_hint": "",
+  "description": "Vantor is hiring a Software Engineer, Platform APIs. You will own backend services end to end, from design to production, design and build REST APIs that handle millions of requests a day, and improve the performance and reliability of our core services.\n\nWhat we're looking for:\n- MongoDB\n- Redis\n- Django\n- Java\n- FastAPI\nYou have 2-4 years of experience building production systems.\n\nNice to have:\n- Kafka\n\nThis role is based in our Noida office."
+ },
+ {
+  "job_id": "J0029",
+  "title": "Frontend Developer Intern",
+  "company": "Sundial Health",
+  "location": "Remote (India)",
+  "remote": true,
+  "level_hint": "",
+  "description": "Sundial Health is hiring a Frontend Developer Intern. You will turn Figma designs into pixel-perfect, responsive pages, own the frontend architecture and component library, and build fast, accessible user interfaces for our web app.\n\nWhat we're looking for:\n- HTML\n- Next.js\n- Vue\n- Angular\nThis is a 6-month internship for students in their final years. Freshers welcome.\n\nNice to have:\n- REST APIs\n- Figma\n\nThis role is fully remote within India."
+ },
+ {
+  "job_id": "J0030",
+  "title": "Senior Full Stack Engineer",
+  "company": "Orbitly",
+  "location": "Gurgaon",
+  "remote": false,
+  "level_hint": "",
+  "description": "Orbitly is hiring a Senior Full Stack Engineer. You will own product features from database schema to UI, build web apps end to end with React and Node, and move fast in a small product team.\n\nWhat we're looking for:\n- REST APIs\n- React\n- JavaScript\n- Node.js\n- SQL\nYou have 5+ years of experience and have led projects end to end.\n\nNice to have:\n- AWS\n- Redis\n\nThis role is based in our Gurgaon office."
+ },
+ {
+  "job_id": "J0031",
+  "title": "Senior Product Analyst",
+  "company": "Lumora",
+  "location": "Noida",
+  "remote": false,
+  "level_hint": "",
+  "description": "Lumora is hiring a Senior Product Analyst. You will define and track key product metrics, dig into data to answer business questions, and build dashboards that leadership uses every week.\n\nWhat we're looking for:\n- Tableau\n- Data Visualization\n- Pandas\nYou have 5+ years of experience and have led projects end to end.\n\nNice to have:\n- Communication skills\n- A/B testing\n\nThis role is based in our Noida office."
+ },
+ {
+  "job_id": "J0032",
+  "title": "Applied Data Scientist",
+  "company": "Zestbyte",
+  "location": "Remote (India)",
+  "remote": true,
+  "level_hint": "",
+  "description": "Zestbyte is hiring a Applied Data Scientist. You will run experiments and turn results into product decisions, build predictive models for churn, pricing and demand, and explore large datasets to find patterns.\n\nWhat we're looking for:\n- Machine Learning\n- Deep Learning\n- SQL\nYou have 2-4 years of experience building production systems.\n\nNice to have:\n- PyTorch\n- Spark\n\nThis role is fully remote within India."
+ },
+ {
+  "job_id": "J0033",
+  "title": "Machine Learning Engineer",
+  "company": "Redkite Analytics",
+  "location": "Mumbai, Maharashtra",
+  "remote": false,
+  "level_hint": "",
+  "description": "Redkite Analytics is hiring a Machine Learning Engineer. You will optimise model latency and serving cost, build pipelines that take models to production, and work with data scientists to productionise research.\n\nWhat we're looking for:\n- Deep Learning\n- Python\n- Machine Learning\n- PyTorch\nWe're looking for freshers or people with 0-1 years of experience.\n\nNice to have:\n- Spark\n\nThis role is based in our Mumbai office."
+ },
+ {
+  "job_id": "J0034",
+  "title": "AI Engineer II",
+  "company": "Lumora",
+  "location": "Delhi",
+  "remote": false,
+  "level_hint": "",
+  "description": "Lumora is hiring a AI Engineer II. You will design retrieval pipelines over large document collections, evaluate and improve the quality of model outputs, and build LLM-powered agents that use tools and remember context.\n\nWhat we're looking for:\n- Semantic Search\n- Python\n- RAG\n- Prompt Engineering\nYou have 2-4 years of experience building production systems.\n\nNice to have:\n- Information Retrieval\n- Docker\n\nThis role is based in our Delhi office."
+ },
+ {
+  "job_id": "J0035",
+  "title": "Lead Data Engineer",
+  "company": "Tarnwave",
+  "location": "Bengaluru, Karnataka",
+  "remote": false,
+  "level_hint": "",
+  "description": "Tarnwave is hiring a Lead Data Engineer. You will process billions of events with Spark and Kafka, model data in our warehouse for analytics teams, and improve data quality and monitoring.\n\nWhat we're looking for:\n- SQL\n- Python\n- Spark\n- Kafka\nYou have 5+ years of experience and have led projects end to end.\n\nNice to have:\n- AWS\n- GCP\n\nThis role is based in our Bengaluru office."
+ },
+ {
+  "job_id": "J0036",
+  "title": "DevOps Engineer",
+  "company": "Tidewell",
+  "location": "Mumbai",
+  "remote": false,
+  "level_hint": "",
+  "description": "Tidewell is hiring a DevOps Engineer. You will manage cloud infrastructure as code, keep production up with monitoring and on-call, and cut cloud costs without hurting reliability.\n\nWhat we're looking for:\n- Linux\n- CI/CD\n- AWS\nWe're looking for freshers or people with 0-1 years of experience.\n\nNice to have:\n- GCP\n- Azure\n\nThis role is based in our Mumbai office."
+ },
+ {
+  "job_id": "J0037",
+  "title": "Mobile Engineer II",
+  "company": "Saffron Systems",
+  "location": "New Delhi",
+  "remote": false,
+  "level_hint": "",
+  "description": "Saffron Systems is hiring a Mobile Engineer II. You will work with designers on smooth mobile experiences, improve app performance and crash rates, and build and ship features in our mobile app.\n\nWhat we're looking for:\n- Flutter\n- Android\n- Java\nYou have 2-4 years of experience building production systems.\n\nNice to have:\n- Git\n\nThis role is based in our New Delhi office."
+ },
+ {
+  "job_id": "J0038",
+  "title": "QA Automation Engineer",
+  "company": "Quillstack",
+  "location": "Gurugram, Haryana",
+  "remote": false,
+  "level_hint": "",
+  "description": "Quillstack is hiring a QA Automation Engineer. You will find and report bugs before release, write automated test suites for web and API, and own release quality for a product area.\n\nWhat we're looking for:\n- Selenium\n- Manual Testing\n- Java\n- Test Automation\n- Unit testing\nYou have 2-4 years of experience building production systems.\n\nNice to have:\n- Agile\n\nThis role is based in our Gurugram office."
+ },
+ {
+  "job_id": "J0039",
+  "title": "Senior Security Engineer",
+  "company": "Juniper Arc",
+  "location": "Gurgaon, India",
+  "remote": false,
+  "level_hint": "",
+  "description": "Juniper Arc is hiring a Senior Security Engineer. You will train engineers on secure coding, run penetration tests on our apps, and harden our cloud and network setup.\n\nWhat we're looking for:\n- Linux\n- SIEM\n- Network Security\n- Penetration Testing\n- Python\nYou have 5+ years of experience and have led projects end to end.\n\nNice to have:\n- Bash\n- AWS\n\nThis role is based in our Gurgaon office."
+ },
+ {
+  "job_id": "J0040",
+  "title": "UX Designer",
+  "company": "Redkite Analytics",
+  "location": "Pune",
+  "remote": false,
+  "level_hint": "",
+  "description": "Redkite Analytics is hiring a UX Designer. You will work with PMs and engineers from idea to launch, maintain our design system, and run user research and usability tests.\n\nWhat we're looking for:\n- User Research\n- UI/UX\n- Figma\n- Prototyping\nYou have 2-4 years of experience building production systems.\n\nNice to have:\n- CSS\n- HTML\n\nThis role is based in our Pune office."
+ },
+ {
+  "job_id": "J0041",
+  "title": "Product Analyst - APM track",
+  "company": "Pinecrest Tech",
+  "location": "Hyderabad, Telangana",
+  "remote": false,
+  "level_hint": "",
+  "description": "Pinecrest Tech is hiring a Product Analyst - APM track. You will own the roadmap for a product area, track metrics and decide what to build next, and talk to users and turn problems into specs.\n\nWhat we're looking for:\n- SQL\n- User Research\n- Agile\n- Communication skills\nWe're looking for freshers or people with 0-1 years of experience.\n\nNice to have:\n- Figma\n\nThis role is based in our Hyderabad office."
+ },
+ {
+  "job_id": "J0042",
+  "title": "Junior Backend Developer",
+  "company": "Brightloop",
+  "location": "Chennai",
+  "remote": false,
+  "level_hint": "",
+  "description": "Brightloop is hiring a Junior Backend Developer. You will improve the performance and reliability of our core services, own backend services end to end, from design to production, and work with product and frontend teams to ship features quickly.\n\nWhat we're looking for:\n- REST APIs\n- SQL\n- FastAPI\nWe're looking for freshers or people with 0-1 years of experience.\n\nNice to have:\n- Kafka\n\nThis role is based in our Chennai office."
+ },
+ {
+  "job_id": "J0043",
+  "title": "UI Developer",
+  "company": "Sundial Health",
+  "location": "Hyderabad",
+  "remote": false,
+  "level_hint": "",
+  "description": "Sundial Health is hiring a UI Developer. You will build fast, accessible user interfaces for our web app, own the frontend architecture and component library, and work closely with designers and backend engineers.\n\nWhat we're looking for:\n- CSS\n- TypeScript\n- JavaScript\n- React\nWe're looking for freshers or people with 0-1 years of experience.\n\nNice to have:\n- GraphQL\n\nThis role is based in our Hyderabad office."
+ },
+ {
+  "job_id": "J0044",
+  "title": "Full Stack Developer Intern",
+  "company": "Pinecrest Tech",
+  "location": "Pune",
+  "remote": false,
+  "level_hint": "",
+  "description": "Pinecrest Tech is hiring a Full Stack Developer Intern. You will own product features from database schema to UI, ship features across the frontend and backend, and move fast in a small product team.\n\nWhat we're looking for:\n- MongoDB\n- Express\n- Node.js\n- SQL\nThis is a 6-month internship for students in their final years. Freshers welcome.\n\nNice to have:\n- AWS\n\nThis role is based in our Pune office."
+ },
+ {
+  "job_id": "J0045",
+  "title": "Data Analyst II",
+  "company": "Brightloop",
+  "location": "Noida",
+  "remote": false,
+  "level_hint": "",
+  "description": "Brightloop is hiring a Data Analyst II. You will define and track key product metrics, dig into data to answer business questions, and build dashboards that leadership uses every week.\n\nWhat we're looking for:\n- Tableau\n- Power BI\n- Data Visualization\n- Statistics\n- Python\nYou have 2-4 years of experience building production systems.\n\nNice to have:\n- A/B testing\n\nThis role is based in our Noida office."
+ },
+ {
+  "job_id": "J0046",
+  "title": "Senior Data Scientist",
+  "company": "Tarnwave",
+  "location": "Gurgaon, India",
+  "remote": false,
+  "level_hint": "",
+  "description": "Tarnwave is hiring a Senior Data Scientist. You will build predictive models for churn, pricing and demand, take models from notebook to production with engineers, and run experiments and turn results into product decisions.\n\nWhat we're looking for:\n- Deep Learning\n- Pandas\n- Statistics\nYou have 5+ years of experience and have led projects end to end.\n\nNice to have:\n- PyTorch\n\nThis role is based in our Gurgaon office."
+ },
+ {
+  "job_id": "J0047",
+  "title": "MLOps Engineer",
+  "company": "Sundial Health",
+  "location": "Delhi",
+  "remote": false,
+  "level_hint": "",
+  "description": "Sundial Health is hiring a MLOps Engineer. You will build pipelines that take models to production, optimise model latency and serving cost, and train, deploy and monitor deep learning models.\n\nWhat we're looking for:\n- Deep Learning\n- Machine Learning\n- TensorFlow\n- Docker\nYou have 2-4 years of experience building production systems.\n\nNice to have:\n- Kubernetes\n\nThis role is based in our Delhi office."
+ },
+ {
+  "job_id": "J0048",
+  "title": "AI Engineer",
+  "company": "Zestbyte",
+  "location": "Remote (India)",
+  "remote": true,
+  "level_hint": "",
+  "description": "Zestbyte is hiring a AI Engineer. You will build LLM-powered agents that use tools and remember context, ship AI features to production and keep them reliable, and design retrieval pipelines over large document collections.\n\nWhat we're looking for:\n- Prompt Engineering\n- Python\n- RAG\nWe're looking for freshers or people with 0-1 years of experience.\n\nNice to have:\n- Docker\n- Information Retrieval\n\nThis role is fully remote within India."
+ },
+ {
+  "job_id": "J0049",
+  "title": "Data Engineer II",
+  "company": "Lumora",
+  "location": "Chennai, Tamil Nadu",
+  "remote": false,
+  "level_hint": "",
+  "description": "Lumora is hiring a Data Engineer II. You will model data in our warehouse for analytics teams, build and maintain reliable data pipelines, and process billions of events with Spark and Kafka.\n\nWhat we're looking for:\n- ETL\n- SQL\n- Airflow\n- Python\n- Spark\nYou have 2-4 years of experience building production systems.\n\nNice to have:\n- GCP\n\nThis role is based in our Chennai office."
+ },
+ {
+  "job_id": "J0050",
+  "title": "DevOps Intern",
+  "company": "Sundial Health",
+  "location": "Pune",
+  "remote": false,
+  "level_hint": "",
+  "description": "Sundial Health is hiring a DevOps Intern. You will manage cloud infrastructure as code, build CI/CD pipelines for dozens of services, and keep production up with monitoring and on-call.\n\nWhat we're looking for:\n- Kubernetes\n- Linux\n- Terraform\n- Bash\n- CI/CD\nThis is a 6-month internship for students in their final years. Freshers welcome.\n\nNice to have:\n- Golang\n- Python\n\nThis role is based in our Pune office."
+ },
+ {
+  "job_id": "J0051",
+  "title": "Mobile Engineer II",
+  "company": "Lumora",
+  "location": "Remote (India)",
+  "remote": true,
+  "level_hint": "",
+  "description": "Lumora is hiring a Mobile Engineer II. You will publish releases to the Play Store, work with designers on smooth mobile experiences, and improve app performance and crash rates.\n\nWhat we're looking for:\n- Android\n- Kotlin\n- Flutter\n- Java\n- React Native\nYou have 2-4 years of experience building production systems.\n\nNice to have:\n- Unit testing\n\nThis role is fully remote within India."
+ },
+ {
+  "job_id": "J0052",
+  "title": "Senior SDET",
+  "company": "Quillstack",
+  "location": "Mumbai",
+  "remote": false,
+  "level_hint": "",
+  "description": "Quillstack is hiring a Senior SDET. You will write automated test suites for web and API, find and report bugs before release, and own release quality for a product area.\n\nWhat we're looking for:\n- Manual Testing\n- Java\n- Python\nYou have 5+ years of experience and have led projects end to end.\n\nNice to have:\n- Agile\n- SQL\n\nThis role is based in our Mumbai office."
+ },
+ {
+  "job_id": "J0053",
+  "title": "SOC Analyst",
+  "company": "Zestbyte",
+  "location": "Mumbai, Maharashtra",
+  "remote": false,
+  "level_hint": "",
+  "description": "Zestbyte is hiring a SOC Analyst. You will run penetration tests on our apps, train engineers on secure coding, and monitor and respond to security alerts.\n\nWhat we're looking for:\n- Linux\n- Network Security\n- Python\n- Penetration Testing\nWe're looking for freshers or people with 0-1 years of experience.\n\nNice to have:\n- Bash\n- AWS\n\nThis role is based in our Mumbai office."
+ },
+ {
+  "job_id": "J0054",
+  "title": "Senior Product Designer",
+  "company": "Ambergate",
+  "location": "Chennai, Tamil Nadu",
+  "remote": false,
+  "level_hint": "",
+  "description": "Ambergate is hiring a Senior Product Designer. You will design flows and screens for our app, run user research and usability tests, and work with PMs and engineers from idea to launch.\n\nWhat we're looking for:\n- UI/UX\n- Prototyping\n- Figma\nYou have 5+ years of experience and have led projects end to end.\n\nNice to have:\n- HTML\n- Agile\n\nThis role is based in our Chennai office."
+ },
+ {
+  "job_id": "J0055",
+  "title": "Product Manager - Growth",
+  "company": "Redkite Analytics",
+  "location": "Remote (India)",
+  "remote": true,
+  "level_hint": "",
+  "description": "Redkite Analytics is hiring a Product Manager - Growth. You will own the roadmap for a product area, talk to users and turn problems into specs, and work with engineering and design to ship.\n\nWhat we're looking for:\n- Communication skills\n- Agile\n- User Research\n- Product Management\nYou have 2-4 years of experience building production systems.\n\nNice to have:\n- Figma\n- A/B testing\n\nThis role is fully remote within India."
+ },
+ {
+  "job_id": "J0056",
+  "title": "Junior Backend Developer",
+  "company": "Cobaltine",
+  "location": "Pune, Maharashtra",
+  "remote": false,
+  "level_hint": "",
+  "description": "Cobaltine is hiring a Junior Backend Developer. You will work with product and frontend teams to ship features quickly, own backend services end to end, from design to production, and improve the performance and reliability of our core services.\n\nWhat we're looking for:\n- Redis\n- Spring Boot\n- Node.js\n- MongoDB\n- REST APIs\nWe're looking for freshers or people with 0-1 years of experience.\n\nNice to have:\n- Kafka\n- System Design\n\nThis role is based in our Pune office."
+ },
+ {
+  "job_id": "J0057",
+  "title": "Senior Frontend Engineer",
+  "company": "Redkite Analytics",
+  "location": "Delhi",
+  "remote": false,
+  "level_hint": "",
+  "description": "Redkite Analytics is hiring a Senior Frontend Engineer. You will turn Figma designs into pixel-perfect, responsive pages, work closely with designers and backend engineers, and build fast, accessible user interfaces for our web app.\n\nWhat we're looking for:\n- Next.js\n- Angular\n- HTML\nYou have 5+ years of experience and have led projects end to end.\n\nNice to have:\n- REST APIs\n- GraphQL\n\nThis role is based in our Delhi office."
+ },
+ {
+  "job_id": "J0058",
+  "title": "MERN Stack Intern",
+  "company": "Quillstack",
+  "location": "Hyderabad, Telangana",
+  "remote": false,
+  "level_hint": "",
+  "description": "Quillstack is hiring a MERN Stack Intern. You will move fast in a small product team, build web apps end to end with React and Node, and own product features from database schema to UI.\n\nWhat we're looking for:\n- REST APIs\n- React\n- TypeScript\n- Node.js\n- MongoDB\nThis is a 6-month internship for students in their final years. Freshers welcome.\n\nNice to have:\n- Docker\n\nThis role is based in our Hyderabad office."
+ },
+ {
+  "job_id": "J0059",
+  "title": "Product Analyst",
+  "company": "Fernhill Digital",
+  "location": "Gurgaon",
+  "remote": false,
+  "level_hint": "",
+  "description": "Fernhill Digital is hiring a Product Analyst. You will define and track key product metrics, build dashboards that leadership uses every week, and present findings clearly to non-technical teams.\n\nWhat we're looking for:\n- Pandas\n- Data Visualization\n- Tableau\n- SQL\n- Statistics\nYou have 2-4 years of experience building production systems.\n\nNice to have:\n- Communication skills\n\nThis role is based in our Gurgaon office."
+ },
+ {
+  "job_id": "J0060",
+  "title": "Associate Data Scientist",
+  "company": "Orbitly",
+  "location": "Remote (India)",
+  "remote": true,
+  "level_hint": "",
+  "description": "Orbitly is hiring a Associate Data Scientist. You will explore large datasets to find patterns, build predictive models for churn, pricing and demand, and take models from notebook to production with engineers.\n\nWhat we're looking for:\n- Statistics\n- Python\n- SQL\n- Deep Learning\n- Pandas\nWe're looking for freshers or people with 0-1 years of experience.\n\nNice to have:\n- Spark\n- PyTorch\n\nThis role is fully remote within India."
+ },
+ {
+  "job_id": "J0061",
+  "title": "Machine Learning Engineer II",
+  "company": "Norvale",
+  "location": "Noida, Uttar Pradesh",
+  "remote": false,
+  "level_hint": "",
+  "description": "Norvale is hiring a Machine Learning Engineer II. You will optimise model latency and serving cost, build pipelines that take models to production, and work with data scientists to productionise research.\n\nWhat we're looking for:\n- Machine Learning\n- Deep Learning\n- PyTorch\n- Docker\n- Python\nYou have 2-4 years of experience building production systems.\n\nNice to have:\n- Computer Vision\n\nThis role is based in our Noida office."
+ },
+ {
+  "job_id": "J0062",
+  "title": "AI Engineer II",
+  "company": "Norvale",
+  "location": "Chennai",
+  "remote": false,
+  "level_hint": "",
+  "description": "Norvale is hiring a AI Engineer II. You will design retrieval pipelines over large document collections, ship AI features to production and keep them reliable, and evaluate and improve the quality of model outputs.\n\nWhat we're looking for:\n- Vector Databases\n- LangChain\n- LLM evals\n- RAG\nYou have 2-4 years of experience building production systems.\n\nNice to have:\n- Docker\n- Information Retrieval\n\nThis role is based in our Chennai office."
+ },
+ {
+  "job_id": "J0063",
+  "title": "Data Engineering Intern",
+  "company": "Brightloop",
+  "location": "Hyderabad",
+  "remote": false,
+  "level_hint": "",
+  "description": "Brightloop is hiring a Data Engineering Intern. You will process billions of events with Spark and Kafka, build and maintain reliable data pipelines, and improve data quality and monitoring.\n\nWhat we're looking for:\n- Airflow\n- Spark\n- Python\n- ETL\n- Kafka\nThis is a 6-month internship for students in their final years. Freshers welcome.\n\nNice to have:\n- GCP\n- AWS\n\nThis role is based in our Hyderabad office."
+ },
+ {
+  "job_id": "J0064",
+  "title": "DevOps Engineer II",
+  "company": "Cobaltine",
+  "location": "Noida, Uttar Pradesh",
+  "remote": false,
+  "level_hint": "",
+  "description": "Cobaltine is hiring a DevOps Engineer II. You will keep production up with monitoring and on-call, cut cloud costs without hurting reliability, and build CI/CD pipelines for dozens of services.\n\nWhat we're looking for:\n- AWS\n- CI/CD\n- Kubernetes\n- Docker\nYou have 2-4 years of experience building production systems.\n\nNice to have:\n- Azure\n\nThis role is based in our Noida office."
+ },
+ {
+  "job_id": "J0065",
+  "title": "Mobile App Intern",
+  "company": "Orbitly",
+  "location": "Remote (India)",
+  "remote": true,
+  "level_hint": "",
+  "description": "Orbitly is hiring a Mobile App Intern. You will build and ship features in our mobile app, publish releases to the Play Store, and work with designers on smooth mobile experiences.\n\nWhat we're looking for:\n- Flutter\n- Java\n- React Native\n- Kotlin\nThis is a 6-month internship for students in their final years. Freshers welcome.\n\nNice to have:\n- Git\n\nThis role is fully remote within India."
+ },
+ {
+  "job_id": "J0066",
+  "title": "Senior QA Engineer",
+  "company": "Mosaic Grid",
+  "location": "Mumbai",
+  "remote": false,
+  "level_hint": "",
+  "description": "Mosaic Grid is hiring a Senior QA Engineer. You will own release quality for a product area, set up testing in our CI pipeline, and find and report bugs before release.\n\nWhat we're looking for:\n- Manual Testing\n- Python\n- Selenium\nYou have 5+ years of experience and have led projects end to end.\n\nNice to have:\n- SQL\n- Agile\n\nThis role is based in our Mumbai office."
+ },
+ {
+  "job_id": "J0067",
+  "title": "Cyber Security Intern",
+  "company": "Ambergate",
+  "location": "Remote (India)",
+  "remote": true,
+  "level_hint": "",
+  "description": "Ambergate is hiring a Cyber Security Intern. You will run penetration tests on our apps, monitor and respond to security alerts, and harden our cloud and network setup.\n\nWhat we're looking for:\n- Network Security\n- Linux\n- SIEM\nThis is a 6-month internship for students in their final years. Freshers welcome.\n\nNice to have:\n- Bash\n- AWS\n\nThis role is fully remote within India."
+ },
+ {
+  "job_id": "J0068",
+  "title": "Junior UX Designer",
+  "company": "Tarnwave",
+  "location": "Gurugram, Haryana",
+  "remote": false,
+  "level_hint": "",
+  "description": "Tarnwave is hiring a Junior UX Designer. You will work with PMs and engineers from idea to launch, maintain our design system, and run user research and usability tests.\n\nWhat we're looking for:\n- Prototyping\n- UI/UX\n- User Research\n- Figma\nWe're looking for freshers or people with 0-1 years of experience.\n\nNice to have:\n- Agile\n- HTML\n\nThis role is based in our Gurugram office."
+ },
+ {
+  "job_id": "J0069",
+  "title": "Senior Product Manager",
+  "company": "Sundial Health",
+  "location": "Hyderabad, Telangana",
+  "remote": false,
+  "level_hint": "",
+  "description": "Sundial Health is hiring a Senior Product Manager. You will track metrics and decide what to build next, talk to users and turn problems into specs, and own the roadmap for a product area.\n\nWhat we're looking for:\n- SQL\n- Product Management\n- User Research\nYou have 5+ years of experience and have led projects end to end.\n\nNice to have:\n- A/B testing\n- Figma\n\nThis role is based in our Hyderabad office."
+ },
+ {
+  "job_id": "J0070",
+  "title": "Senior Backend Engineer",
+  "company": "Ambergate",
+  "location": "Chennai, Tamil Nadu",
+  "remote": false,
+  "level_hint": "",
+  "description": "Ambergate is hiring a Senior Backend Engineer. You will own backend services end to end, from design to production, design and build REST APIs that handle millions of requests a day, and improve the performance and reliability of our core services.\n\nWhat we're looking for:\n- Python\n- Django\n- SQL\nYou have 5+ years of experience and have led projects end to end.\n\nNice to have:\n- System Design\n\nThis role is based in our Chennai office."
+ },
+ {
+  "job_id": "J0071",
+  "title": "Frontend Engineer II",
+  "company": "Ambergate",
+  "location": "Delhi",
+  "remote": false,
+  "level_hint": "",
+  "description": "Ambergate is hiring a Frontend Engineer II. You will turn Figma designs into pixel-perfect, responsive pages, build fast, accessible user interfaces for our web app, and own the frontend architecture and component library.\n\nWhat we're looking for:\n- CSS\n- Vue\n- JavaScript\nYou have 2-4 years of experience building production systems.\n\nNice to have:\n- GraphQL\n\nThis role is based in our Delhi office."
+ },
+ {
+  "job_id": "J0072",
+  "title": "Full Stack Developer Intern",
+  "company": "Orbitly",
+  "location": "Delhi",
+  "remote": false,
+  "level_hint": "",
+  "description": "Orbitly is hiring a Full Stack Developer Intern. You will move fast in a small product team, build web apps end to end with React and Node, and own product features from database schema to UI.\n\nWhat we're looking for:\n- React\n- Node.js\n- TypeScript\n- MongoDB\nThis is a 6-month internship for students in their final years. Freshers welcome.\n\nNice to have:\n- Docker\n\nThis role is based in our Delhi office."
+ },
+ {
+  "job_id": "J0073",
+  "title": "Data Analyst II",
+  "company": "Vantor",
+  "location": "Remote (India)",
+  "remote": true,
+  "level_hint": "",
+  "description": "Vantor is hiring a Data Analyst II. You will build dashboards that leadership uses every week, dig into data to answer business questions, and define and track key product metrics.\n\nWhat we're looking for:\n- Pandas\n- Statistics\n- SQL\n- Data Visualization\nYou have 2-4 years of experience building production systems.\n\nNice to have:\n- Spark\n- Communication skills\n\nThis role is fully remote within India."
+ },
+ {
+  "job_id": "J0074",
+  "title": "Data Science Intern",
+  "company": "Tarnwave",
+  "location": "Remote (India)",
+  "remote": true,
+  "level_hint": "",
+  "description": "Tarnwave is hiring a Data Science Intern. You will explore large datasets to find patterns, build predictive models for churn, pricing and demand, and take models from notebook to production with engineers.\n\nWhat we're looking for:\n- Pandas\n- SQL\n- Deep Learning\n- Statistics\nThis is a 6-month internship for students in their final years. Freshers welcome.\n\nNice to have:\n- Spark\n- PyTorch\n\nThis role is fully remote within India."
+ },
+ {
+  "job_id": "J0075",
+  "title": "Senior MLOps Engineer",
+  "company": "Saffron Systems",
+  "location": "Delhi",
+  "remote": false,
+  "level_hint": "",
+  "description": "Saffron Systems is hiring a Senior MLOps Engineer. You will work with data scientists to productionise research, build pipelines that take models to production, and optimise model latency and serving cost.\n\nWhat we're looking for:\n- TensorFlow\n- Machine Learning\n- Deep Learning\n- PyTorch\nYou have 5+ years of experience and have led projects end to end.\n\nNice to have:\n- Spark\n\nThis role is based in our Delhi office."
+ },
+ {
+  "job_id": "J0076",
+  "title": "AI Engineer",
+  "company": "Norvale",
+  "location": "Remote (India)",
+  "remote": true,
+  "level_hint": "",
+  "description": "Norvale is hiring a AI Engineer. You will build LLM-powered agents that use tools and remember context, evaluate and improve the quality of model outputs, and design retrieval pipelines over large document collections.\n\nWhat we're looking for:\n- LLMs\n- Embeddings\n- Python\nWe're looking for freshers or people with 0-1 years of experience.\n\nNice to have:\n- Information Retrieval\n- FastAPI\n\nThis role is fully remote within India."
+ },
+ {
+  "job_id": "J0077",
+  "title": "Big Data Engineer",
+  "company": "Ambergate",
+  "location": "Mumbai, Maharashtra",
+  "remote": false,
+  "level_hint": "",
+  "description": "Ambergate is hiring a Big Data Engineer. You will process billions of events with Spark and Kafka, improve data quality and monitoring, and model data in our warehouse for analytics teams.\n\nWhat we're looking for:\n- Spark\n- Python\n- SQL\n- ETL\nYou have 2-4 years of experience building production systems.\n\nNice to have:\n- AWS\n- Docker\n\nThis role is based in our Mumbai office."
+ },
+ {
+  "job_id": "J0078",
+  "title": "DevOps Intern",
+  "company": "Ambergate",
+  "location": "Delhi",
+  "remote": false,
+  "level_hint": "",
+  "description": "Ambergate is hiring a DevOps Intern. You will keep production up with monitoring and on-call, manage cloud infrastructure as code, and cut cloud costs without hurting reliability.\n\nWhat we're looking for:\n- Bash\n- Linux\n- Kubernetes\n- AWS\n- Terraform\nThis is a 6-month internship for students in their final years. Freshers welcome.\n\nNice to have:\n- Azure\n- GCP\n\nThis role is based in our Delhi office."
+ },
+ {
+  "job_id": "J0079",
+  "title": "Senior Android Engineer",
+  "company": "Brightloop",
+  "location": "Mumbai, Maharashtra",
+  "remote": false,
+  "level_hint": "",
+  "description": "Brightloop is hiring a Senior Android Engineer. You will improve app performance and crash rates, publish releases to the Play Store, and work with designers on smooth mobile experiences.\n\nWhat we're looking for:\n- React Native\n- Kotlin\n- Flutter\nYou have 5+ years of experience and have led projects end to end.\n\nNice to have:\n- Git\n- Unit testing\n\nThis role is based in our Mumbai office."
+ },
+ {
+  "job_id": "J0080",
+  "title": "SDET II",
+  "company": "Orbitly",
+  "location": "Gurugram, Haryana",
+  "remote": false,
+  "level_hint": "",
+  "description": "Orbitly is hiring a SDET II. You will own release quality for a product area, find and report bugs before release, and write automated test suites for web and API.\n\nWhat we're looking for:\n- Selenium\n- Unit testing\n- Manual Testing\n- Test Automation\n- Java\nYou have 2-4 years of experience building production systems.\n\nNice to have:\n- Agile\n- SQL\n\nThis role is based in our Gurugram office."
+ },
+ {
+  "job_id": "J0081",
+  "title": "Security Engineer II",
+  "company": "Cobaltine",
+  "location": "Remote (India)",
+  "remote": true,
+  "level_hint": "",
+  "description": "Cobaltine is hiring a Security Engineer II. You will monitor and respond to security alerts, train engineers on secure coding, and harden our cloud and network setup.\n\nWhat we're looking for:\n- Python\n- Linux\n- SIEM\n- Penetration Testing\n- Network Security\nYou have 2-4 years of experience building production systems.\n\nNice to have:\n- Bash\n\nThis role is fully remote within India."
+ },
+ {
+  "job_id": "J0082",
+  "title": "UI/UX Designer",
+  "company": "Cobaltine",
+  "location": "Remote (India)",
+  "remote": true,
+  "level_hint": "",
+  "description": "Cobaltine is hiring a UI/UX Designer. You will work with PMs and engineers from idea to launch, maintain our design system, and design flows and screens for our app.\n\nWhat we're looking for:\n- Figma\n- Prototyping\n- UI/UX\n- User Research\nWe're looking for freshers or people with 0-1 years of experience.\n\nNice to have:\n- HTML\n\nThis role is fully remote within India."
+ },
+ {
+  "job_id": "J0083",
+  "title": "Product Manager - Growth",
+  "company": "Kitepath Labs",
+  "location": "Hyderabad, Telangana",
+  "remote": false,
+  "level_hint": "",
+  "description": "Kitepath Labs is hiring a Product Manager - Growth. You will work with engineering and design to ship, own the roadmap for a product area, and talk to users and turn problems into specs.\n\nWhat we're looking for:\n- Product Management\n- Communication skills\n- User Research\n- Agile\nYou have 2-4 years of experience building production systems.\n\nNice to have:\n- A/B testing\n- Figma\n\nThis role is based in our Hyderabad office."
+ },
+ {
+  "job_id": "J0084",
+  "title": "Backend Developer Intern",
+  "company": "Redkite Analytics",
+  "location": "Chennai",
+  "remote": false,
+  "level_hint": "",
+  "description": "Redkite Analytics is hiring a Backend Developer Intern. You will improve the performance and reliability of our core services, work with product and frontend teams to ship features quickly, and own backend services end to end, from design to production.\n\nWhat we're looking for:\n- SQL\n- FastAPI\n- Redis\nThis is a 6-month internship for students in their final years. Freshers welcome.\n\nNice to have:\n- Kubernetes\n\nThis role is based in our Chennai office."
+ },
+ {
+  "job_id": "J0085",
+  "title": "UI Developer",
+  "company": "Quillstack",
+  "location": "Gurgaon, India",
+  "remote": false,
+  "level_hint": "",
+  "description": "Quillstack is hiring a UI Developer. You will turn Figma designs into pixel-perfect, responsive pages, work closely with designers and backend engineers, and build fast, accessible user interfaces for our web app.\n\nWhat we're looking for:\n- HTML\n- Vue\n- TypeScript\n- Next.js\n- JavaScript\nWe're looking for freshers or people with 0-1 years of experience.\n\nNice to have:\n- Figma\n\nThis role is based in our Gurgaon office."
+ },
+ {
+  "job_id": "J0086",
+  "title": "Full Stack Developer Intern",
+  "company": "Tidewell",
+  "location": "Remote (India)",
+  "remote": true,
+  "level_hint": "",
+  "description": "Tidewell is hiring a Full Stack Developer Intern. You will move fast in a small product team, ship features across the frontend and backend, and build web apps end to end with React and Node.\n\nWhat we're looking for:\n- REST APIs\n- TypeScript\n- JavaScript\n- SQL\nThis is a 6-month internship for students in their final years. Freshers welcome.\n\nNice to have:\n- Next.js\n- Docker\n\nThis role is fully remote within India."
+ },
+ {
+  "job_id": "J0087",
+  "title": "Junior Data Analyst",
+  "company": "Vantor",
+  "location": "Pune, Maharashtra",
+  "remote": false,
+  "level_hint": "",
+  "description": "Vantor is hiring a Junior Data Analyst. You will define and track key product metrics, dig into data to answer business questions, and build dashboards that leadership uses every week.\n\nWhat we're looking for:\n- Tableau\n- Power BI\n- Data Visualization\nWe're looking for freshers or people with 0-1 years of experience.\n\nNice to have:\n- A/B testing\n\nThis role is based in our Pune office."
+ },
+ {
+  "job_id": "J0088",
+  "title": "Applied Data Scientist",
+  "company": "Sundial Health",
+  "location": "Gurgaon, India",
+  "remote": false,
+  "level_hint": "",
+  "description": "Sundial Health is hiring a Applied Data Scientist. You will explore large datasets to find patterns, take models from notebook to production with engineers, and build predictive models for churn, pricing and demand.\n\nWhat we're looking for:\n- Pandas\n- SQL\n- Python\n- scikit-learn\n- Statistics\nYou have 2-4 years of experience building production systems.\n\nNice to have:\n- Spark\n\nThis role is based in our Gurgaon office."
+ },
+ {
+  "job_id": "J0089",
+  "title": "Senior Machine Learning Engineer",
+  "company": "Kitepath Labs",
+  "location": "Hyderabad, Telangana",
+  "remote": false,
+  "level_hint": "",
+  "description": "Kitepath Labs is hiring a Senior Machine Learning Engineer. You will optimise model latency and serving cost, build pipelines that take models to production, and work with data scientists to productionise research.\n\nWhat we're looking for:\n- Docker\n- Machine Learning\n- Deep Learning\nYou have 5+ years of experience and have led projects end to end.\n\nNice to have:\n- Spark\n\nThis role is based in our Hyderabad office."
+ },
+ {
+  "job_id": "J0090",
+  "title": "Applied AI Engineer",
+  "company": "Fernhill Digital",
+  "location": "Bangalore, India",
+  "remote": false,
+  "level_hint": "",
+  "description": "Fernhill Digital is hiring a Applied AI Engineer. You will design retrieval pipelines over large document collections, ship AI features to production and keep them reliable, and build LLM-powered agents that use tools and remember context.\n\nWhat we're looking for:\n- Vector Databases\n- LLMs\n- LangChain\nWe're looking for freshers or people with 0-1 years of experience.\n\nNice to have:\n- FastAPI\n- Information Retrieval\n\nThis role is based in our Bangalore office."
+ },
+ {
+  "job_id": "J0091",
+  "title": "Big Data Engineer",
+  "company": "Mosaic Grid",
+  "location": "Remote (India)",
+  "remote": true,
+  "level_hint": "",
+  "description": "Mosaic Grid is hiring a Big Data Engineer. You will model data in our warehouse for analytics teams, process billions of events with Spark and Kafka, and build and maintain reliable data pipelines.\n\nWhat we're looking for:\n- ETL\n- Python\n- Spark\nYou have 2-4 years of experience building production systems.\n\nNice to have:\n- Docker\n- GCP\n\nThis role is fully remote within India."
+ },
+ {
+  "job_id": "J0092",
+  "title": "Platform Engineer",
+  "company": "Cobaltine",
+  "location": "Hyderabad, Telangana",
+  "remote": false,
+  "level_hint": "",
+  "description": "Cobaltine is hiring a Platform Engineer. You will build CI/CD pipelines for dozens of services, manage cloud infrastructure as code, and keep production up with monitoring and on-call.\n\nWhat we're looking for:\n- Docker\n- Kubernetes\n- Terraform\nYou have 2-4 years of experience building production systems.\n\nNice to have:\n- GCP\n\nThis role is based in our Hyderabad office."
+ },
+ {
+  "job_id": "J0093",
+  "title": "Mobile Engineer",
+  "company": "Ambergate",
+  "location": "Bangalore, India",
+  "remote": false,
+  "level_hint": "",
+  "description": "Ambergate is hiring a Mobile Engineer. You will improve app performance and crash rates, work with designers on smooth mobile experiences, and publish releases to the Play Store.\n\nWhat we're looking for:\n- React Native\n- Flutter\n- Android\nWe're looking for freshers or people with 0-1 years of experience.\n\nNice to have:\n- REST APIs\n\nThis role is based in our Bangalore office."
+ },
+ {
+  "job_id": "J0094",
+  "title": "Software Testing Intern",
+  "company": "Sundial Health",
+  "location": "Delhi",
+  "remote": false,
+  "level_hint": "",
+  "description": "Sundial Health is hiring a Software Testing Intern. You will own release quality for a product area, find and report bugs before release, and set up testing in our CI pipeline.\n\nWhat we're looking for:\n- Python\n- Test Automation\n- Manual Testing\nThis is a 6-month internship for students in their final years. Freshers welcome.\n\nNice to have:\n- CI/CD\n- SQL\n\nThis role is based in our Delhi office."
+ },
+ {
+  "job_id": "J0095",
+  "title": "Security Engineer II",
+  "company": "Ambergate",
+  "location": "Mumbai, Maharashtra",
+  "remote": false,
+  "level_hint": "",
+  "description": "Ambergate is hiring a Security Engineer II. You will monitor and respond to security alerts, run penetration tests on our apps, and train engineers on secure coding.\n\nWhat we're looking for:\n- SIEM\n- Network Security\n- Python\nYou have 2-4 years of experience building production systems.\n\nNice to have:\n- Bash\n- AWS\n\nThis role is based in our Mumbai office."
+ },
+ {
+  "job_id": "J0096",
+  "title": "Product Designer II",
+  "company": "Saffron Systems",
+  "location": "Noida",
+  "remote": false,
+  "level_hint": "",
+  "description": "Saffron Systems is hiring a Product Designer II. You will run user research and usability tests, work with PMs and engineers from idea to launch, and design flows and screens for our app.\n\nWhat we're looking for:\n- User Research\n- Figma\n- UI/UX\n- Prototyping\nYou have 2-4 years of experience building production systems.\n\nNice to have:\n- Agile\n- CSS\n\nThis role is based in our Noida office."
+ },
+ {
+  "job_id": "J0097",
+  "title": "Product Analyst - APM track",
+  "company": "Tarnwave",
+  "location": "Remote (India)",
+  "remote": true,
+  "level_hint": "",
+  "description": "Tarnwave is hiring a Product Analyst - APM track. You will track metrics and decide what to build next, work with engineering and design to ship, and own the roadmap for a product area.\n\nWhat we're looking for:\n- Product Management\n- SQL\n- Agile\nWe're looking for freshers or people with 0-1 years of experience.\n\nNice to have:\n- A/B testing\n\nThis role is fully remote within India."
+ },
+ {
+  "job_id": "J0098",
+  "title": "Senior Backend Engineer",
+  "company": "Zestbyte",
+  "location": "Remote (India)",
+  "remote": true,
+  "level_hint": "",
+  "description": "Zestbyte is hiring a Senior Backend Engineer. You will design and build REST APIs that handle millions of requests a day, work with product and frontend teams to ship features quickly, and improve the performance and reliability of our core services.\n\nWhat we're looking for:\n- Redis\n- Microservices\n- FastAPI\n- Java\n- MongoDB\nYou have 5+ years of experience and have led projects end to end.\n\nNice to have:\n- AWS\n- Kafka\n\nThis role is fully remote within India."
+ },
+ {
+  "job_id": "J0099",
+  "title": "Frontend Engineer",
+  "company": "Tidewell",
+  "location": "Chennai, Tamil Nadu",
+  "remote": false,
+  "level_hint": "",
+  "description": "Tidewell is hiring a Frontend Engineer. You will work closely with designers and backend engineers, build fast, accessible user interfaces for our web app, and turn Figma designs into pixel-perfect, responsive pages.\n\nWhat we're looking for:\n- React\n- Next.js\n- CSS\n- Vue\n- JavaScript\nWe're looking for freshers or people with 0-1 years of experience.\n\nNice to have:\n- GraphQL\n\nThis role is based in our Chennai office."
+ },
+ {
+  "job_id": "J0100",
+  "title": "Junior Full Stack Developer",
+  "company": "Norvale",
+  "location": "Gurgaon, India",
+  "remote": false,
+  "level_hint": "",
+  "description": "Norvale is hiring a Junior Full Stack Developer. You will ship features across the frontend and backend, build web apps end to end with React and Node, and move fast in a small product team.\n\nWhat we're looking for:\n- React\n- MongoDB\n- SQL\n- REST APIs\n- TypeScript\nWe're looking for freshers or people with 0-1 years of experience.\n\nNice to have:\n- Next.js\n- Redis\n\nThis role is based in our Gurgaon office."
+ },
+ {
+  "job_id": "J0101",
+  "title": "Business Analyst",
+  "company": "Fernhill Digital",
+  "location": "Gurgaon, India",
+  "remote": false,
+  "level_hint": "",
+  "description": "Fernhill Digital is hiring a Business Analyst. You will present findings clearly to non-technical teams, define and track key product metrics, and dig into data to answer business questions.\n\nWhat we're looking for:\n- SQL\n- Python\n- Tableau\nWe're looking for freshers or people with 0-1 years of experience.\n\nNice to have:\n- Communication skills\n- A/B testing\n\nThis role is based in our Gurgaon office."
+ },
+ {
+  "job_id": "J0102",
+  "title": "Applied Data Scientist",
+  "company": "Kitepath Labs",
+  "location": "Gurgaon, India",
+  "remote": false,
+  "level_hint": "",
+  "description": "Kitepath Labs is hiring a Applied Data Scientist. You will explore large datasets to find patterns, take models from notebook to production with engineers, and run experiments and turn results into product decisions.\n\nWhat we're looking for:\n- Machine Learning\n- Python\n- Deep Learning\n- SQL\nYou have 2-4 years of experience building production systems.\n\nNice to have:\n- Spark\n- TensorFlow\n\nThis role is based in our Gurgaon office."
+ },
+ {
+  "job_id": "J0103",
+  "title": "Junior ML Engineer",
+  "company": "Kitepath Labs",
+  "location": "Delhi",
+  "remote": false,
+  "level_hint": "",
+  "description": "Kitepath Labs is hiring a Junior ML Engineer. You will optimise model latency and serving cost, train, deploy and monitor deep learning models, and build pipelines that take models to production.\n\nWhat we're looking for:\n- TensorFlow\n- Docker\n- Python\n- PyTorch\n- Deep Learning\nWe're looking for freshers or people with 0-1 years of experience.\n\nNice to have:\n- Computer Vision\n- AWS\n\nThis role is based in our Delhi office."
+ },
+ {
+  "job_id": "J0104",
+  "title": "LLM Engineer - Search & Agents",
+  "company": "Norvale",
+  "location": "Pune, Maharashtra",
+  "remote": false,
+  "level_hint": "",
+  "description": "Norvale is hiring a LLM Engineer - Search & Agents. You will evaluate and improve the quality of model outputs, design retrieval pipelines over large document collections, and ship AI features to production and keep them reliable.\n\nWhat we're looking for:\n- Prompt Engineering\n- LangChain\n- LLM evals\n- Python\nYou have 2-4 years of experience building production systems.\n\nNice to have:\n- FastAPI\n\nThis role is based in our Pune office."
+ },
+ {
+  "job_id": "J0105",
+  "title": "Big Data Engineer",
+  "company": "Kitepath Labs",
+  "location": "Chennai",
+  "remote": false,
+  "level_hint": "",
+  "description": "Kitepath Labs is hiring a Big Data Engineer. You will improve data quality and monitoring, model data in our warehouse for analytics teams, and build and maintain reliable data pipelines.\n\nWhat we're looking for:\n- Spark\n- ETL\n- Airflow\n- SQL\n- Python\nYou have 2-4 years of experience building production systems.\n\nNice to have:\n- Docker\n\nThis role is based in our Chennai office."
+ },
+ {
+  "job_id": "J0106",
+  "title": "Senior DevOps Engineer",
+  "company": "Tarnwave",
+  "location": "Remote (India)",
+  "remote": true,
+  "level_hint": "",
+  "description": "Tarnwave is hiring a Senior DevOps Engineer. You will manage cloud infrastructure as code, keep production up with monitoring and on-call, and cut cloud costs without hurting reliability.\n\nWhat we're looking for:\n- Docker\n- Linux\n- Kubernetes\nYou have 5+ years of experience and have led projects end to end.\n\nNice to have:\n- Golang\n- Azure\n\nThis role is fully remote within India."
+ },
+ {
+  "job_id": "J0107",
+  "title": "Mobile Engineer II",
+  "company": "Hollowpine",
+  "location": "Hyderabad",
+  "remote": false,
+  "level_hint": "",
+  "description": "Hollowpine is hiring a Mobile Engineer II. You will improve app performance and crash rates, build and ship features in our mobile app, and work with designers on smooth mobile experiences.\n\nWhat we're looking for:\n- React Native\n- Java\n- Kotlin\nYou have 2-4 years of experience building production systems.\n\nNice to have:\n- Unit testing\n- Git\n\nThis role is based in our Hyderabad office."
+ },
+ {
+  "job_id": "J0108",
+  "title": "QA Automation Engineer",
+  "company": "Lumora",
+  "location": "Mumbai, Maharashtra",
+  "remote": false,
+  "level_hint": "",
+  "description": "Lumora is hiring a QA Automation Engineer. You will find and report bugs before release, write automated test suites for web and API, and own release quality for a product area.\n\nWhat we're looking for:\n- Java\n- Test Automation\n- Manual Testing\n- Unit testing\n- Python\nYou have 2-4 years of experience building production systems.\n\nNice to have:\n- CI/CD\n\nThis role is based in our Mumbai office."
+ },
+ {
+  "job_id": "J0109",
+  "title": "Cyber Security Intern",
+  "company": "Juniper Arc",
+  "location": "Gurgaon, India",
+  "remote": false,
+  "level_hint": "",
+  "description": "Juniper Arc is hiring a Cyber Security Intern. You will run penetration tests on our apps, monitor and respond to security alerts, and harden our cloud and network setup.\n\nWhat we're looking for:\n- Network Security\n- SIEM\n- Penetration Testing\n- Python\n- Linux\nThis is a 6-month internship for students in their final years. Freshers welcome.\n\nNice to have:\n- AWS\n- Bash\n\nThis role is based in our Gurgaon office."
+ },
+ {
+  "job_id": "J0110",
+  "title": "UX Designer",
+  "company": "Zestbyte",
+  "location": "Remote (India)",
+  "remote": true,
+  "level_hint": "",
+  "description": "Zestbyte is hiring a UX Designer. You will work with PMs and engineers from idea to launch, run user research and usability tests, and design flows and screens for our app.\n\nWhat we're looking for:\n- Figma\n- Prototyping\n- UI/UX\nYou have 2-4 years of experience building production systems.\n\nNice to have:\n- Agile\n- CSS\n\nThis role is fully remote within India."
+ },
+ {
+  "job_id": "J0111",
+  "title": "APM Intern",
+  "company": "Vantor",
+  "location": "Gurgaon",
+  "remote": false,
+  "level_hint": "",
+  "description": "Vantor is hiring a APM Intern. You will talk to users and turn problems into specs, track metrics and decide what to build next, and own the roadmap for a product area.\n\nWhat we're looking for:\n- Agile\n- User Research\n- Product Management\n- Communication skills\nThis is a 6-month internship for students in their final years. Freshers welcome.\n\nNice to have:\n- Figma\n\nThis role is based in our Gurgaon office."
+ },
+ {
+  "job_id": "J0112",
+  "title": "Software Engineering Intern - Backend",
+  "company": "Norvale",
+  "location": "Delhi",
+  "remote": false,
+  "level_hint": "",
+  "description": "Norvale is hiring a Software Engineering Intern - Backend. You will own backend services end to end, from design to production, improve the performance and reliability of our core services, and design and build REST APIs that handle millions of requests a day.\n\nWhat we're looking for:\n- SQL\n- Microservices\n- REST APIs\n- Node.js\nThis is a 6-month internship for students in their final years. Freshers welcome.\n\nNice to have:\n- System Design\n- Docker\n\nThis role is based in our Delhi office."
+ },
+ {
+  "job_id": "J0113",
+  "title": "Frontend Developer Intern",
+  "company": "Norvale",
+  "location": "Hyderabad, Telangana",
+  "remote": false,
+  "level_hint": "",
+  "description": "Norvale is hiring a Frontend Developer Intern. You will own the frontend architecture and component library, work closely with designers and backend engineers, and turn Figma designs into pixel-perfect, responsive pages.\n\nWhat we're looking for:\n- CSS\n- Next.js\n- JavaScript\nThis is a 6-month internship for students in their final years. Freshers welcome.\n\nNice to have:\n- Figma\n- Jest\n\nThis role is based in our Hyderabad office."
+ },
+ {
+  "job_id": "J0114",
+  "title": "Junior Full Stack Developer",
+  "company": "Norvale",
+  "location": "Mumbai",
+  "remote": false,
+  "level_hint": "",
+  "description": "Norvale is hiring a Junior Full Stack Developer. You will build web apps end to end with React and Node, move fast in a small product team, and own product features from database schema to UI.\n\nWhat we're looking for:\n- React\n- Node.js\n- MongoDB\n- TypeScript\n- JavaScript\nWe're looking for freshers or people with 0-1 years of experience.\n\nNice to have:\n- AWS\n- Redis\n\nThis role is based in our Mumbai office."
+ },
+ {
+  "job_id": "J0115",
+  "title": "Product Analyst",
+  "company": "Vantor",
+  "location": "Mumbai, Maharashtra",
+  "remote": false,
+  "level_hint": "",
+  "description": "Vantor is hiring a Product Analyst. You will dig into data to answer business questions, build dashboards that leadership uses every week, and define and track key product metrics.\n\nWhat we're looking for:\n- Excel\n- Python\n- Pandas\n- Power BI\n- SQL\nYou have 2-4 years of experience building production systems.\n\nNice to have:\n- Spark\n- A/B testing\n\nThis role is based in our Mumbai office."
+ },
+ {
+  "job_id": "J0116",
+  "title": "Data Scientist",
+  "company": "Fernhill Digital",
+  "location": "Mumbai, Maharashtra",
+  "remote": false,
+  "level_hint": "",
+  "description": "Fernhill Digital is hiring a Data Scientist. You will explore large datasets to find patterns, build predictive models for churn, pricing and demand, and take models from notebook to production with engineers.\n\nWhat we're looking for:\n- SQL\n- Statistics\n- Machine Learning\n- Pandas\n- scikit-learn\nWe're looking for freshers or people with 0-1 years of experience.\n\nNice to have:\n- TensorFlow\n- PyTorch\n\nThis role is based in our Mumbai office."
+ },
+ {
+  "job_id": "J0117",
+  "title": "Senior MLOps Engineer",
+  "company": "Kitepath Labs",
+  "location": "New Delhi",
+  "remote": false,
+  "level_hint": "",
+  "description": "Kitepath Labs is hiring a Senior MLOps Engineer. You will work with data scientists to productionise research, train, deploy and monitor deep learning models, and build pipelines that take models to production.\n\nWhat we're looking for:\n- TensorFlow\n- Machine Learning\n- Deep Learning\nYou have 5+ years of experience and have led projects end to end.\n\nNice to have:\n- Kubernetes\n- Computer Vision\n\nThis role is based in our New Delhi office."
+ },
+ {
+  "job_id": "J0118",
+  "title": "LLM Engineer - Search & Agents",
+  "company": "Kitepath Labs",
+  "location": "Hyderabad, Telangana",
+  "remote": false,
+  "level_hint": "",
+  "description": "Kitepath Labs is hiring a LLM Engineer - Search & Agents. You will ship AI features to production and keep them reliable, evaluate and improve the quality of model outputs, and design retrieval pipelines over large document collections.\n\nWhat we're looking for:\n- LLM evals\n- RAG\n- Prompt Engineering\n- LangChain\n- Embeddings\nYou have 2-4 years of experience building production systems.\n\nNice to have:\n- Docker\n\nThis role is based in our Hyderabad office."
+ },
+ {
+  "job_id": "J0119",
+  "title": "Senior Data Engineer",
+  "company": "Mosaic Grid",
+  "location": "Gurugram, Haryana",
+  "remote": false,
+  "level_hint": "",
+  "description": "Mosaic Grid is hiring a Senior Data Engineer. You will improve data quality and monitoring, process billions of events with Spark and Kafka, and build and maintain reliable data pipelines.\n\nWhat we're looking for:\n- Spark\n- ETL\n- Kafka\n- Python\nYou have 5+ years of experience and have led projects end to end.\n\nNice to have:\n- Docker\n\nThis role is based in our Gurugram office."
+ },
+ {
+  "job_id": "J0120",
+  "title": "Cloud Engineering Intern",
+  "company": "Vantor",
+  "location": "Remote (India)",
+  "remote": true,
+  "level_hint": "",
+  "description": "Vantor is hiring a Cloud Engineering Intern. You will cut cloud costs without hurting reliability, keep production up with monitoring and on-call, and build CI/CD pipelines for dozens of services.\n\nWhat we're looking for:\n- Docker\n- CI/CD\n- Linux\n- Bash\nThis is a 6-month internship for students in their final years. Freshers welcome.\n\nNice to have:\n- Azure\n- Python\n\nThis role is fully remote within India."
+ },
+ {
+  "job_id": "J0121",
+  "title": "Android Engineer",
+  "company": "Brightloop",
+  "location": "Chennai",
+  "remote": false,
+  "level_hint": "",
+  "description": "Brightloop is hiring a Android Engineer. You will publish releases to the Play Store, improve app performance and crash rates, and build and ship features in our mobile app.\n\nWhat we're looking for:\n- Java\n- Android\n- Kotlin\n- React Native\nYou have 2-4 years of experience building production systems.\n\nNice to have:\n- Unit testing\n\nThis role is based in our Chennai office."
+ },
+ {
+  "job_id": "J0122",
+  "title": "SDET II",
+  "company": "Saffron Systems",
+  "location": "Noida",
+  "remote": false,
+  "level_hint": "",
+  "description": "Saffron Systems is hiring a SDET II. You will set up testing in our CI pipeline, find and report bugs before release, and write automated test suites for web and API.\n\nWhat we're looking for:\n- Python\n- Selenium\n- Test Automation\nYou have 2-4 years of experience building production systems.\n\nNice to have:\n- SQL\n\nThis role is based in our Noida office."
+ },
+ {
+  "job_id": "J0123",
+  "title": "SOC Analyst",
+  "company": "Kitepath Labs",
+  "location": "Remote (India)",
+  "remote": true,
+  "level_hint": "",
+  "description": "Kitepath Labs is hiring a SOC Analyst. You will train engineers on secure coding, harden our cloud and network setup, and run penetration tests on our apps.\n\nWhat we're looking for:\n- Penetration Testing\n- Python\n- SIEM\n- Linux\n- Network Security\nWe're looking for freshers or people with 0-1 years of experience.\n\nNice to have:\n- Bash\n- AWS\n\nThis role is fully remote within India."
+ },
+ {
+  "job_id": "J0124",
+  "title": "Product Designer II",
+  "company": "Saffron Systems",
+  "location": "Pune",
+  "remote": false,
+  "level_hint": "",
+  "description": "Saffron Systems is hiring a Product Designer II. You will work with PMs and engineers from idea to launch, run user research and usability tests, and maintain our design system.\n\nWhat we're looking for:\n- User Research\n- Figma\n- UI/UX\n- Prototyping\nYou have 2-4 years of experience building production systems.\n\nNice to have:\n- Agile\n\nThis role is based in our Pune office."
+ },
+ {
+  "job_id": "J0125",
+  "title": "Associate Product Manager",
+  "company": "Hollowpine",
+  "location": "Pune",
+  "remote": false,
+  "level_hint": "",
+  "description": "Hollowpine is hiring a Associate Product Manager. You will own the roadmap for a product area, talk to users and turn problems into specs, and work with engineering and design to ship.\n\nWhat we're looking for:\n- User Research\n- Communication skills\n- Agile\n- SQL\n- Product Management\nWe're looking for freshers or people with 0-1 years of experience.\n\nNice to have:\n- Figma\n- A/B testing\n\nThis role is based in our Pune office."
+ },
+ {
+  "job_id": "J0126",
+  "title": "Software Engineer, Platform APIs",
+  "company": "Zestbyte",
+  "location": "New Delhi",
+  "remote": false,
+  "level_hint": "",
+  "description": "Zestbyte is hiring a Software Engineer, Platform APIs. You will own backend services end to end, from design to production, improve the performance and reliability of our core services, and design and build REST APIs that handle millions of requests a day.\n\nWhat we're looking for:\n- REST APIs\n- Node.js\n- Java\n- SQL\n- Microservices\nYou have 2-4 years of experience building production systems.\n\nNice to have:\n- System Design\n\nThis role is based in our New Delhi office."
+ },
+ {
+  "job_id": "J0127",
+  "title": "Frontend Developer Intern",
+  "company": "Brightloop",
+  "location": "Chennai, Tamil Nadu",
+  "remote": false,
+  "level_hint": "",
+  "description": "Brightloop is hiring a Frontend Developer Intern. You will own the frontend architecture and component library, turn Figma designs into pixel-perfect, responsive pages, and build fast, accessible user interfaces for our web app.\n\nWhat we're looking for:\n- TypeScript\n- HTML\n- Next.js\n- Vue\n- CSS\nThis is a 6-month internship for students in their final years. Freshers welcome.\n\nNice to have:\n- GraphQL\n\nThis role is based in our Chennai office."
+ },
+ {
+  "job_id": "J0128",
+  "title": "Senior Full Stack Engineer",
+  "company": "Orbitly",
+  "location": "Remote (India)",
+  "remote": true,
+  "level_hint": "",
+  "description": "Orbitly is hiring a Senior Full Stack Engineer. You will ship features across the frontend and backend, move fast in a small product team, and build web apps end to end with React and Node.\n\nWhat we're looking for:\n- Express\n- React\n- MongoDB\n- TypeScript\nYou have 5+ years of experience and have led projects end to end.\n\nNice to have:\n- Next.js\n\nThis role is fully remote within India."
+ },
+ {
+  "job_id": "J0129",
+  "title": "Product Analyst",
+  "company": "Sundial Health",
+  "location": "Remote (India)",
+  "remote": true,
+  "level_hint": "",
+  "description": "Sundial Health is hiring a Product Analyst. You will define and track key product metrics, build dashboards that leadership uses every week, and dig into data to answer business questions.\n\nWhat we're looking for:\n- Pandas\n- Excel\n- Tableau\n- Power BI\n- Python\nYou have 2-4 years of experience building production systems.\n\nNice to have:\n- A/B testing\n\nThis role is fully remote within India."
+ },
+ {
+  "job_id": "J0130",
+  "title": "Applied Data Scientist",
+  "company": "Cobaltine",
+  "location": "Bangalore, India",
+  "remote": false,
+  "level_hint": "",
+  "description": "Cobaltine is hiring a Applied Data Scientist. You will build predictive models for churn, pricing and demand, explore large datasets to find patterns, and take models from notebook to production with engineers.\n\nWhat we're looking for:\n- SQL\n- Machine Learning\n- Deep Learning\n- scikit-learn\n- Pandas\nYou have 2-4 years of experience building production systems.\n\nNice to have:\n- NLP\n- PyTorch\n\nThis role is based in our Bangalore office."
+ },
+ {
+  "job_id": "J0131",
+  "title": "Junior ML Engineer",
+  "company": "Saffron Systems",
+  "location": "Bangalore",
+  "remote": false,
+  "level_hint": "",
+  "description": "Saffron Systems is hiring a Junior ML Engineer. You will optimise model latency and serving cost, work with data scientists to productionise research, and train, deploy and monitor deep learning models.\n\nWhat we're looking for:\n- TensorFlow\n- Docker\n- Deep Learning\n- Machine Learning\nWe're looking for freshers or people with 0-1 years of experience.\n\nNice to have:\n- Spark\n\nThis role is based in our Bangalore office."
+ },
+ {
+  "job_id": "J0132",
+  "title": "AI Engineering Intern (LLMs)",
+  "company": "Mosaic Grid",
+  "location": "Remote (India)",
+  "remote": true,
+  "level_hint": "",
+  "description": "Mosaic Grid is hiring a AI Engineering Intern (LLMs). You will design retrieval pipelines over large document collections, ship AI features to production and keep them reliable, and build LLM-powered agents that use tools and remember context.\n\nWhat we're looking for:\n- LLM evals\n- LangChain\n- Vector Databases\n- Python\n- Prompt Engineering\nThis is a 6-month internship for students in their final years. Freshers welcome.\n\nNice to have:\n- Information Retrieval\n- Recommender Systems\n\nThis role is fully remote within India."
+ },
+ {
+  "job_id": "J0133",
+  "title": "ETL Developer",
+  "company": "Zestbyte",
+  "location": "Hyderabad",
+  "remote": false,
+  "level_hint": "",
+  "description": "Zestbyte is hiring a ETL Developer. You will improve data quality and monitoring, process billions of events with Spark and Kafka, and model data in our warehouse for analytics teams.\n\nWhat we're looking for:\n- ETL\n- SQL\n- Kafka\n- Spark\nWe're looking for freshers or people with 0-1 years of experience.\n\nNice to have:\n- Docker\n\nThis role is based in our Hyderabad office."
+ },
+ {
+  "job_id": "J0134",
+  "title": "DevOps Intern",
+  "company": "Hollowpine",
+  "location": "Bangalore, India",
+  "remote": false,
+  "level_hint": "",
+  "description": "Hollowpine is hiring a DevOps Intern. You will manage cloud infrastructure as code, keep production up with monitoring and on-call, and build CI/CD pipelines for dozens of services.\n\nWhat we're looking for:\n- Docker\n- Bash\n- Kubernetes\n- Terraform\n- AWS\nThis is a 6-month internship for students in their final years. Freshers welcome.\n\nNice to have:\n- Golang\n\nThis role is based in our Bangalore office."
+ },
+ {
+  "job_id": "J0135",
+  "title": "Senior Android Engineer",
+  "company": "Zestbyte",
+  "location": "Mumbai",
+  "remote": false,
+  "level_hint": "",
+  "description": "Zestbyte is hiring a Senior Android Engineer. You will improve app performance and crash rates, work with designers on smooth mobile experiences, and build and ship features in our mobile app.\n\nWhat we're looking for:\n- Java\n- Android\n- Kotlin\n- React Native\nYou have 5+ years of experience and have led projects end to end.\n\nNice to have:\n- Unit testing\n\nThis role is based in our Mumbai office."
+ },
+ {
+  "job_id": "J0136",
+  "title": "QA Intern",
+  "company": "Norvale",
+  "location": "Gurgaon, India",
+  "remote": false,
+  "level_hint": "",
+  "description": "Norvale is hiring a QA Intern. You will own release quality for a product area, find and report bugs before release, and set up testing in our CI pipeline.\n\nWhat we're looking for:\n- Selenium\n- Manual Testing\n- Java\n- Unit testing\nThis is a 6-month internship for students in their final years. Freshers welcome.\n\nNice to have:\n- Agile\n\nThis role is based in our Gurgaon office."
+ },
+ {
+  "job_id": "J0137",
+  "title": "Security Analyst",
+  "company": "Zestbyte",
+  "location": "Mumbai",
+  "remote": false,
+  "level_hint": "",
+  "description": "Zestbyte is hiring a Security Analyst. You will monitor and respond to security alerts, train engineers on secure coding, and run penetration tests on our apps.\n\nWhat we're looking for:\n- SIEM\n- Network Security\n- Linux\nWe're looking for freshers or people with 0-1 years of experience.\n\nNice to have:\n- AWS\n- Bash\n\nThis role is based in our Mumbai office."
+ },
+ {
+  "job_id": "J0138",
+  "title": "Product Designer",
+  "company": "Saffron Systems",
+  "location": "Mumbai",
+  "remote": false,
+  "level_hint": "",
+  "description": "Saffron Systems is hiring a Product Designer. You will work with PMs and engineers from idea to launch, maintain our design system, and design flows and screens for our app.\n\nWhat we're looking for:\n- User Research\n- Figma\n- UI/UX\n- Prototyping\nWe're looking for freshers or people with 0-1 years of experience.\n\nNice to have:\n- HTML\n\nThis role is based in our Mumbai office."
+ },
+ {
+  "job_id": "J0139",
+  "title": "Product Analyst - APM track",
+  "company": "Ambergate",
+  "location": "Remote (India)",
+  "remote": true,
+  "level_hint": "",
+  "description": "Ambergate is hiring a Product Analyst - APM track. You will own the roadmap for a product area, track metrics and decide what to build next, and talk to users and turn problems into specs.\n\nWhat we're looking for:\n- Product Management\n- Agile\n- SQL\n- User Research\n- Communication skills\nWe're looking for freshers or people with 0-1 years of experience.\n\nNice to have:\n- Figma\n- A/B testing\n\nThis role is fully remote within India."
+ },
+ {
+  "job_id": "J0140",
+  "title": "Backend Engineer",
+  "company": "Cobaltine",
+  "location": "Hyderabad",
+  "remote": false,
+  "level_hint": "",
+  "description": "Cobaltine is hiring a Backend Engineer. You will design and build REST APIs that handle millions of requests a day, improve the performance and reliability of our core services, and work with product and frontend teams to ship features quickly.\n\nWhat we're looking for:\n- MongoDB\n- Microservices\n- SQL\nWe're looking for freshers or people with 0-1 years of experience.\n\nNice to have:\n- Kafka\n- System Design\n\nThis role is based in our Hyderabad office."
+ },
+ {
+  "job_id": "J0141",
+  "title": "Web Engineer - Frontend",
+  "company": "Mosaic Grid",
+  "location": "Chennai, Tamil Nadu",
+  "remote": false,
+  "level_hint": "",
+  "description": "Mosaic Grid is hiring a Web Engineer - Frontend. You will work closely with designers and backend engineers, build fast, accessible user interfaces for our web app, and own the frontend architecture and component library.\n\nWhat we're looking for:\n- Next.js\n- Angular\n- HTML\n- Vue\n- JavaScript\nYou have 2-4 years of experience building production systems.\n\nNice to have:\n- REST APIs\n- Figma\n\nThis role is based in our Chennai office."
+ },
+ {
+  "job_id": "J0142",
+  "title": "MERN Developer",
+  "company": "Redkite Analytics",
+  "location": "Chennai, Tamil Nadu",
+  "remote": false,
+  "level_hint": "",
+  "description": "Redkite Analytics is hiring a MERN Developer. You will ship features across the frontend and backend, build web apps end to end with React and Node, and own product features from database schema to UI.\n\nWhat we're looking for:\n- Express\n- MongoDB\n- Node.js\n- REST APIs\nWe're looking for freshers or people with 0-1 years of experience.\n\nNice to have:\n- Next.js\n\nThis role is based in our Chennai office."
+ },
+ {
+  "job_id": "J0143",
+  "title": "Business Analytics Intern",
+  "company": "Mosaic Grid",
+  "location": "New Delhi",
+  "remote": false,
+  "level_hint": "",
+  "description": "Mosaic Grid is hiring a Business Analytics Intern. You will define and track key product metrics, build dashboards that leadership uses every week, and present findings clearly to non-technical teams.\n\nWhat we're looking for:\n- SQL\n- Data Visualization\n- Pandas\n- Excel\n- Tableau\nThis is a 6-month internship for students in their final years. Freshers welcome.\n\nNice to have:\n- A/B testing\n- Spark\n\nThis role is based in our New Delhi office."
+ },
+ {
+  "job_id": "J0144",
+  "title": "Lead Data Scientist",
+  "company": "Saffron Systems",
+  "location": "Gurgaon, India",
+  "remote": false,
+  "level_hint": "",
+  "description": "Saffron Systems is hiring a Lead Data Scientist. You will explore large datasets to find patterns, take models from notebook to production with engineers, and run experiments and turn results into product decisions.\n\nWhat we're looking for:\n- Pandas\n- SQL\n- Machine Learning\n- scikit-learn\n- Python\nYou have 5+ years of experience and have led projects end to end.\n\nNice to have:\n- Spark\n- PyTorch\n\nThis role is based in our Gurgaon office."
+ },
+ {
+  "job_id": "J0145",
+  "title": "Machine Learning Engineer",
+  "company": "Tidewell",
+  "location": "Chennai",
+  "remote": false,
+  "level_hint": "",
+  "description": "Tidewell is hiring a Machine Learning Engineer. You will build pipelines that take models to production, train, deploy and monitor deep learning models, and work with data scientists to productionise research.\n\nWhat we're looking for:\n- PyTorch\n- TensorFlow\n- Deep Learning\n- Docker\nWe're looking for freshers or people with 0-1 years of experience.\n\nNice to have:\n- AWS\n\nThis role is based in our Chennai office."
+ },
+ {
+  "job_id": "J0146",
+  "title": "AI Engineer II",
+  "company": "Pinecrest Tech",
+  "location": "Mumbai",
+  "remote": false,
+  "level_hint": "",
+  "description": "Pinecrest Tech is hiring a AI Engineer II. You will ship AI features to production and keep them reliable, evaluate and improve the quality of model outputs, and design retrieval pipelines over large document collections.\n\nWhat we're looking for:\n- RAG\n- Embeddings\n- LangChain\n- LLMs\nYou have 2-4 years of experience building production systems.\n\nNice to have:\n- FastAPI\n- Information Retrieval\n\nThis role is based in our Mumbai office."
+ },
+ {
+  "job_id": "J0147",
+  "title": "Data Engineer",
+  "company": "Zestbyte",
+  "location": "Hyderabad, Telangana",
+  "remote": false,
+  "level_hint": "",
+  "description": "Zestbyte is hiring a Data Engineer. You will build and maintain reliable data pipelines, improve data quality and monitoring, and model data in our warehouse for analytics teams.\n\nWhat we're looking for:\n- SQL\n- ETL\n- Python\n- Spark\nWe're looking for freshers or people with 0-1 years of experience.\n\nNice to have:\n- AWS\n\nThis role is based in our Hyderabad office."
+ },
+ {
+  "job_id": "J0148",
+  "title": "DevOps Intern",
+  "company": "Brightloop",
+  "location": "Gurgaon, India",
+  "remote": false,
+  "level_hint": "",
+  "description": "Brightloop is hiring a DevOps Intern. You will cut cloud costs without hurting reliability, manage cloud infrastructure as code, and keep production up with monitoring and on-call.\n\nWhat we're looking for:\n- CI/CD\n- Terraform\n- Kubernetes\nThis is a 6-month internship for students in their final years. Freshers welcome.\n\nNice to have:\n- Golang\n\nThis role is based in our Gurgaon office."
+ },
+ {
+  "job_id": "J0149",
+  "title": "Android Engineer",
+  "company": "Zestbyte",
+  "location": "Bangalore, India",
+  "remote": false,
+  "level_hint": "",
+  "description": "Zestbyte is hiring a Android Engineer. You will improve app performance and crash rates, build and ship features in our mobile app, and work with designers on smooth mobile experiences.\n\nWhat we're looking for:\n- Android\n- Flutter\n- React Native\n- Java\nYou have 2-4 years of experience building production systems.\n\nNice to have:\n- Unit testing\n\nThis role is based in our Bangalore office."
+ }
+]

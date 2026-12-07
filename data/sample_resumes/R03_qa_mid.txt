@@ -1,0 +1,10 @@
+Arjun Das
+Gurgaon, India
+
+2 years of experience. I write automated checks for web apps.
+Open to remote or on-site roles.
+
+Skills: Python, automation testing, Java, Jenkins
+
+Experience:
+- Norvale (2 years): shipped production work using Python, automation testing and Java.

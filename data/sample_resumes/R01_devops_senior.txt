@@ -1,0 +1,10 @@
+Diya Nair
+Gurgaon, India
+
+6 years of experience, led teams and projects. I work on cloud setup, containers and release pipelines.
+Open to remote or on-site roles.
+
+Skills: Terraform, CI/CD, Bash, AWS, Python
+
+Experience:
+- Hollowpine (lead, 6 years): led a team; owned systems built with Terraform and CI/CD.

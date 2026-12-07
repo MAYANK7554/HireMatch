@@ -1,0 +1,39 @@
+@import "tailwindcss";
+@import "@fontsource/source-sans-3/400.css";
+@import "@fontsource/source-sans-3/600.css";
+@import "@fontsource/source-sans-3/700.css";
+@import "@fontsource/source-code-pro/400.css";
+
+/* Colours and fonts, in the style of the original Streamlit page. */
+@theme {
+  --font-sans: "Source Sans 3", system-ui, sans-serif;
+  --font-mono: "Source Code Pro", ui-monospace, monospace;
+  --color-ink: #31333f;        /* main text */
+  --color-muted: #6b6d78;      /* captions */
+  --color-brand: #ff4b4b;      /* buttons, tabs, sliders, bars */
+  --color-brand-dark: #e03e3e;
+  --color-panel: #f5f5f3;      /* sidebar, input boxes */
+  --color-line: #e3e3e0;       /* borders */
+}
+
+body { color: var(--color-ink); }
+
+/* Tailwind removes default list / heading styles. Put a few back for the
+   agent's replies, which come as Markdown (lists, bold, small tables). */
+.markdown > * + * { margin-top: 0.5rem; }
+.markdown ul { list-style: disc; padding-left: 1.25rem; }
+.markdown ol { list-style: decimal; padding-left: 1.25rem; }
+.markdown li + li { margin-top: 0.25rem; }
+.markdown strong { font-weight: 600; }
+.markdown a { color: var(--color-brand); text-decoration: underline; }
+.markdown code { font-family: var(--font-mono); font-size: 0.85em; background: var(--color-panel); padding: 0 0.25rem; border-radius: 0.25rem; }
+.markdown table { border-collapse: collapse; display: block; overflow-x: auto; }
+.markdown th, .markdown td { border: 1px solid var(--color-line); padding: 0.25rem 0.6rem; text-align: left; }
+.markdown th { font-weight: 600; }
+
+/* Slider: red up to the knob, light grey after it (set --fill from React). */
+.slider { appearance: none; height: 4px; border-radius: 9999px; cursor: pointer;
+  background: linear-gradient(to right, var(--color-brand) var(--fill), #e5e5e2 var(--fill)); }
+.slider::-webkit-slider-thumb { appearance: none; width: 16px; height: 16px; border-radius: 9999px; background: var(--color-brand); }
+.slider::-moz-range-thumb { width: 16px; height: 16px; border: 0; border-radius: 9999px; background: var(--color-brand); }
+.slider:focus-visible { outline: 2px solid var(--color-brand); outline-offset: 4px; }

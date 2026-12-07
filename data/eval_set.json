@@ -1,0 +1,1214 @@
+[
+ {
+  "id": "R00",
+  "kind": "resume",
+  "text": "Ananya Khan\nBangalore, India\n\nFinal-year B.Tech student, looking for an internship. I automate infrastructure and deployments.\nOpen to remote or on-site roles.\n\nSkills: k8s, Terraform, AWS, Bash, Golang\n\nProjects:\n- Built a college project using k8s and Terraform.\n- Hackathon finalist.\n",
+  "target": {
+   "family": "devops",
+   "level": "intern",
+   "city": "bengaluru",
+   "open_to_remote": true
+  },
+  "relevant": {
+   "J0050": 1,
+   "J0067": 1,
+   "J0078": 1,
+   "J0120": 2,
+   "J0134": 2,
+   "J0148": 1
+  }
+ },
+ {
+  "id": "R01",
+  "kind": "resume",
+  "text": "Diya Nair\nGurgaon, India\n\n6 years of experience, led teams and projects. I work on cloud setup, containers and release pipelines.\nOpen to remote or on-site roles.\n\nSkills: Terraform, CI/CD, Bash, AWS, Python\n\nExperience:\n- Hollowpine (lead, 6 years): led a team; owned systems built with Terraform and CI/CD.\n",
+  "target": {
+   "family": "devops",
+   "level": "senior",
+   "city": "gurugram",
+   "open_to_remote": true
+  },
+  "relevant": {
+   "J0008": 2,
+   "J0022": 2,
+   "J0039": 1,
+   "J0064": 1,
+   "J0098": 1,
+   "J0106": 2
+  }
+ },
+ {
+  "id": "R02",
+  "kind": "resume",
+  "text": "Rohan Singh\nMumbai, India\n\nRecent graduate (fresher). I find bugs and automate tests.\nOnly looking for on-site roles in Mumbai.\n\nSkills: automation testing, Unit testing, Java, SQL\n\nInternship (6 months): worked with automation testing and Unit testing.\nProjects:\n- Personal project using Java.\n",
+  "target": {
+   "family": "qa",
+   "level": "entry",
+   "city": "mumbai",
+   "open_to_remote": false
+  },
+  "relevant": {
+   "J0010": 2,
+   "J0024": 2,
+   "J0108": 1
+  }
+ },
+ {
+  "id": "R03",
+  "kind": "resume",
+  "text": "Arjun Das\nGurgaon, India\n\n2 years of experience. I write automated checks for web apps.\nOpen to remote or on-site roles.\n\nSkills: Python, automation testing, Java, Jenkins\n\nExperience:\n- Norvale (2 years): shipped production work using Python, automation testing and Java.\n",
+  "target": {
+   "family": "qa",
+   "level": "mid",
+   "city": "gurugram",
+   "open_to_remote": true
+  },
+  "relevant": {
+   "J0000": 1,
+   "J0028": 1,
+   "J0038": 2,
+   "J0080": 2,
+   "J0108": 1,
+   "J0122": 2,
+   "J0126": 1
+  }
+ },
+ {
+  "id": "R04",
+  "kind": "resume",
+  "text": "Isha Sharma\nHyderabad, India\n\n6 years of experience, led teams and projects. I enjoy owning features across the whole web stack.\nOpen to remote or on-site roles.\n\nSkills: Node.js, MongoDB, REST APIs, Docker\n\nExperience:\n- Saffron Systems (lead, 6 years): led a team; owned systems built with Node.js and MongoDB.\n",
+  "target": {
+   "family": "fullstack",
+   "level": "senior",
+   "city": "hyderabad",
+   "open_to_remote": true
+  },
+  "relevant": {
+   "J0016": 1,
+   "J0030": 1,
+   "J0098": 1,
+   "J0128": 2
+  }
+ },
+ {
+  "id": "R05",
+  "kind": "resume",
+  "text": "Rohan Reddy\nMumbai, India\n\n3 years of experience. I build the pipelines that move and clean data.\nOpen to remote or on-site roles.\n\nSkills: SQL, ETL, Airflow, Python, Docker\n\nExperience:\n- Tarnwave (3 years): shipped production work using SQL, ETL and Airflow.\n",
+  "target": {
+   "family": "data_engineer",
+   "level": "mid",
+   "city": "mumbai",
+   "open_to_remote": true
+  },
+  "relevant": {
+   "J0000": 1,
+   "J0007": 1,
+   "J0032": 1,
+   "J0049": 1,
+   "J0077": 2,
+   "J0091": 2,
+   "J0105": 1
+  }
+ },
+ {
+  "id": "R06",
+  "kind": "resume",
+  "text": "Rohan Nair\nNoida, India\n\nRecent graduate (fresher). I turn user problems into product plans.\nOpen to remote or on-site roles.\n\nSkills: Communication skills, SQL, Agile, Product Management, User Research, Figma\n\nInternship (6 months): worked with Communication skills and SQL.\nProjects:\n- Personal project using Agile.\n",
+  "target": {
+   "family": "product_manager",
+   "level": "entry",
+   "city": "noida",
+   "open_to_remote": true
+  },
+  "relevant": {
+   "J0012": 1,
+   "J0013": 1,
+   "J0017": 1,
+   "J0026": 1,
+   "J0041": 1,
+   "J0055": 1,
+   "J0068": 1,
+   "J0082": 1,
+   "J0097": 2,
+   "J0101": 1,
+   "J0111": 1,
+   "J0125": 1,
+   "J0139": 2
+  }
+ },
+ {
+  "id": "R07",
+  "kind": "resume",
+  "text": "Diya Sharma\nNoida, India\n\nRecent graduate (fresher). I make products easy and pleasant to use.\nOpen to remote or on-site roles.\n\nSkills: UI/UX, Prototyping, User Research, Agile\n\nInternship (6 months): worked with UI/UX and Prototyping.\nProjects:\n- Personal project using User Research.\n",
+  "target": {
+   "family": "designer",
+   "level": "entry",
+   "city": "noida",
+   "open_to_remote": true
+  },
+  "relevant": {
+   "J0012": 2,
+   "J0026": 2,
+   "J0068": 2,
+   "J0082": 2,
+   "J0085": 1,
+   "J0096": 1,
+   "J0097": 1,
+   "J0110": 1,
+   "J0138": 1,
+   "J0139": 1
+  }
+ },
+ {
+  "id": "R08",
+  "kind": "resume",
+  "text": "Arjun Reddy\nChennai, India\n\n3 years of experience. I turn designs into clean, interactive web pages.\nOpen to remote or on-site roles.\n\nSkills: Next.js, Vue, HTML, ReactJS, TypeScript, REST APIs\n\nExperience:\n- Orbitly (3 years): shipped production work using Next.js, Vue and HTML.\n",
+  "target": {
+   "family": "frontend",
+   "level": "mid",
+   "city": "chennai",
+   "open_to_remote": true
+  },
+  "relevant": {
+   "J0001": 2,
+   "J0071": 1,
+   "J0099": 1,
+   "J0110": 1,
+   "J0141": 2
+  }
+ },
+ {
+  "id": "R09",
+  "kind": "resume",
+  "text": "Rohan Patel\nBangalore, India\n\n5 years of experience, led teams and projects. I work on data infrastructure and warehousing.\nOpen to remote or on-site roles.\n\nSkills: Airflow, SQL, Python, Kafka, GCP\n\nExperience:\n- Juniper Arc (lead, 5 years): led a team; owned systems built with Airflow and SQL.\n",
+  "target": {
+   "family": "data_engineer",
+   "level": "senior",
+   "city": "bengaluru",
+   "open_to_remote": true
+  },
+  "relevant": {
+   "J0035": 2,
+   "J0091": 1,
+   "J0098": 1,
+   "J0119": 1
+  }
+ },
+ {
+  "id": "R10",
+  "kind": "resume",
+  "text": "Vihaan Das\nNoida, India\n\n3 years of experience. I keep servers and deployments running smoothly.\nOnly looking for on-site roles in Noida.\n\nSkills: Linux, Terraform, GitHub Actions, Docker, Bash, Python\n\nExperience:\n- Fernhill Digital (3 years): shipped production work using Linux, Terraform and GitHub Actions.\n",
+  "target": {
+   "family": "devops",
+   "level": "mid",
+   "city": "noida",
+   "open_to_remote": false
+  },
+  "relevant": {
+   "J0008": 1,
+   "J0028": 1,
+   "J0064": 2,
+   "J0092": 1,
+   "J0126": 1
+  }
+ },
+ {
+  "id": "R11",
+  "kind": "resume",
+  "text": "Isha Khan\nNoida, India\n\n2 years of experience. I sketch, prototype and test app designs with users.\nOpen to remote or on-site roles.\n\nSkills: User Research, Prototyping, Figma, UI/UX, CSS\n\nExperience:\n- Fernhill Digital (2 years): shipped production work using User Research, Prototyping and Figma.\n",
+  "target": {
+   "family": "designer",
+   "level": "mid",
+   "city": "noida",
+   "open_to_remote": true
+  },
+  "relevant": {
+   "J0001": 1,
+   "J0012": 1,
+   "J0013": 1,
+   "J0026": 1,
+   "J0040": 1,
+   "J0055": 1,
+   "J0068": 1,
+   "J0071": 1,
+   "J0082": 1,
+   "J0096": 2,
+   "J0110": 2,
+   "J0124": 1
+  }
+ },
+ {
+  "id": "R12",
+  "kind": "resume",
+  "text": "Aarav Nair\nNoida, India\n\n3 years of experience. I make products easy and pleasant to use.\nOpen to remote or on-site roles.\n\nSkills: User Research, Figma, Prototyping, UI/UX, Agile\n\nExperience:\n- Norvale (3 years): shipped production work using User Research, Figma and Prototyping.\n",
+  "target": {
+   "family": "designer",
+   "level": "mid",
+   "city": "noida",
+   "open_to_remote": true
+  },
+  "relevant": {
+   "J0001": 1,
+   "J0012": 1,
+   "J0013": 1,
+   "J0026": 1,
+   "J0040": 1,
+   "J0055": 1,
+   "J0068": 1,
+   "J0071": 1,
+   "J0082": 1,
+   "J0096": 2,
+   "J0110": 2,
+   "J0124": 1
+  }
+ },
+ {
+  "id": "R13",
+  "kind": "resume",
+  "text": "Vihaan Patel\nPune, India\n\n4 years of experience. I work on chatbots, retrieval and AI agents.\nOpen to remote or on-site roles.\n\nSkills: LangChain, RAG, Prompt Engineering, Information Retrieval\n\nExperience:\n- Tidewell (4 years): shipped production work using LangChain, RAG and Prompt Engineering.\n",
+  "target": {
+   "family": "llm_engineer",
+   "level": "mid",
+   "city": "pune",
+   "open_to_remote": true
+  },
+  "relevant": {
+   "J0000": 1,
+   "J0020": 2,
+   "J0032": 1,
+   "J0034": 1,
+   "J0048": 1,
+   "J0062": 1,
+   "J0076": 1,
+   "J0104": 2,
+   "J0118": 1,
+   "J0146": 1
+  }
+ },
+ {
+  "id": "R14",
+  "kind": "resume",
+  "text": "Kabir Joshi\nBengaluru, India\n\n4 years of experience. I develop and publish mobile applications.\nOpen to remote or on-site roles.\n\nSkills: Flutter, Android, Kotlin, React Native, Java, REST APIs\n\nExperience:\n- Mosaic Grid (4 years): shipped production work using Flutter, Android and Kotlin.\n",
+  "target": {
+   "family": "mobile",
+   "level": "mid",
+   "city": "bengaluru",
+   "open_to_remote": true
+  },
+  "relevant": {
+   "J0001": 1,
+   "J0023": 1,
+   "J0037": 1,
+   "J0051": 2,
+   "J0093": 1,
+   "J0107": 1,
+   "J0121": 1,
+   "J0149": 2
+  }
+ },
+ {
+  "id": "R15",
+  "kind": "resume",
+  "text": "Meera Das\nChennai, India\n\nFinal-year B.Tech student, looking for an internship. I like working on the systems behind an app: APIs, databases and queues.\nOnly looking for on-site roles in Chennai.\n\nSkills: Java, Python, MongoDB, RESTful services, AWS\n\nProjects:\n- Built a college project using Java and Python.\n- Hackathon finalist.\n",
+  "target": {
+   "family": "backend",
+   "level": "intern",
+   "city": "chennai",
+   "open_to_remote": false
+  },
+  "relevant": {
+   "J0014": 1,
+   "J0042": 1,
+   "J0084": 2,
+   "J0112": 1
+  }
+ },
+ {
+  "id": "R16",
+  "kind": "resume",
+  "text": "Isha Khan\nNoida, India\n\n5 years of experience, led teams and projects. I enjoy owning features across the whole web stack.\nOpen to remote or on-site roles.\n\nSkills: React, MongoDB, RESTful services, Express, Redis\n\nExperience:\n- Vantor (lead, 5 years): led a team; owned systems built with React and MongoDB.\n",
+  "target": {
+   "family": "fullstack",
+   "level": "senior",
+   "city": "noida",
+   "open_to_remote": true
+  },
+  "relevant": {
+   "J0030": 2,
+   "J0057": 1,
+   "J0098": 1,
+   "J0128": 2
+  }
+ },
+ {
+  "id": "R17",
+  "kind": "resume",
+  "text": "Diya Sharma\nHyderabad, India\n\nRecent graduate (fresher). I monitor networks for threats.\nOpen to remote or on-site roles.\n\nSkills: Network Security, Linux, SIEM, VAPT, Bash\n\nInternship (6 months): worked with Network Security and Linux.\nProjects:\n- Personal project using SIEM.\n",
+  "target": {
+   "family": "security",
+   "level": "entry",
+   "city": "hyderabad",
+   "open_to_remote": true
+  },
+  "relevant": {
+   "J0025": 1,
+   "J0053": 1,
+   "J0067": 1,
+   "J0081": 1,
+   "J0123": 2,
+   "J0137": 1
+  }
+ },
+ {
+  "id": "R18",
+  "kind": "resume",
+  "text": "Isha Singh\nMumbai, India\n\nFinal-year B.Tech student, looking for an internship. I turn user problems into product plans.\nOpen to remote or on-site roles.\n\nSkills: Agile, User Research, SQL, Figma\n\nProjects:\n- Built a college project using Agile and User Research.\n- Hackathon finalist.\n",
+  "target": {
+   "family": "product_manager",
+   "level": "intern",
+   "city": "mumbai",
+   "open_to_remote": true
+  },
+  "relevant": {
+   "J0003": 1,
+   "J0027": 2,
+   "J0097": 1,
+   "J0111": 1,
+   "J0139": 1
+  }
+ },
+ {
+  "id": "R19",
+  "kind": "resume",
+  "text": "Sara Reddy\nGurgaon, India\n\n3 years of experience. I analyse data and explain what it means for the business.\nOnly looking for on-site roles in Gurgaon.\n\nSkills: Python, Excel, Statistics, Power BI, Tableau, A/B testing\n\nExperience:\n- Mosaic Grid (3 years): shipped production work using Python, Excel and Statistics.\n",
+  "target": {
+   "family": "data_analyst",
+   "level": "mid",
+   "city": "gurugram",
+   "open_to_remote": false
+  },
+  "relevant": {
+   "J0004": 1,
+   "J0013": 1,
+   "J0017": 1,
+   "J0031": 1,
+   "J0045": 2,
+   "J0059": 2,
+   "J0073": 1,
+   "J0088": 1,
+   "J0101": 1,
+   "J0102": 1,
+   "J0115": 1,
+   "J0129": 1
+  }
+ },
+ {
+  "id": "R20",
+  "kind": "resume",
+  "text": "Sara Iyer\nNew Delhi, India\n\n3 years of experience. I care about how websites look and feel to users.\nOpen to remote or on-site roles.\n\nSkills: CSS, Vue, Next.js, Figma\n\nExperience:\n- Pinecrest Tech (3 years): shipped production work using CSS, Vue and Next.js.\n",
+  "target": {
+   "family": "frontend",
+   "level": "mid",
+   "city": "delhi",
+   "open_to_remote": true
+  },
+  "relevant": {
+   "J0001": 2,
+   "J0057": 1,
+   "J0071": 2,
+   "J0085": 1,
+   "J0096": 1,
+   "J0110": 1,
+   "J0141": 1
+  }
+ },
+ {
+  "id": "R21",
+  "kind": "resume",
+  "text": "Isha Nair\nNew Delhi, India\n\n7 years of experience, led teams and projects. I work on model training pipelines and serving.\nOpen to remote or on-site roles.\n\nSkills: machine learning, Deep Learning, TensorFlow, Docker, PyTorch, Computer Vision\n\nExperience:\n- Cobaltine (lead, 7 years): led a team; owned systems built with machine learning and Deep Learning.\n",
+  "target": {
+   "family": "ml_engineer",
+   "level": "senior",
+   "city": "delhi",
+   "open_to_remote": true
+  },
+  "relevant": {
+   "J0005": 2,
+   "J0006": 1,
+   "J0046": 1,
+   "J0047": 1,
+   "J0061": 1,
+   "J0075": 2,
+   "J0089": 1,
+   "J0117": 2,
+   "J0144": 1
+  }
+ },
+ {
+  "id": "R22",
+  "kind": "resume",
+  "text": "Isha Gupta\nMumbai, India\n\nFinal-year B.Tech student, looking for an internship. I work on data infrastructure and warehousing.\nOpen to remote or on-site roles.\n\nSkills: Python, SQL, Spark, Kafka, AWS\n\nProjects:\n- Built a college project using Python and SQL.\n- Hackathon finalist.\n",
+  "target": {
+   "family": "data_engineer",
+   "level": "intern",
+   "city": "mumbai",
+   "open_to_remote": true
+  },
+  "relevant": {
+   "J0021": 2,
+   "J0063": 1,
+   "J0074": 1
+  }
+ },
+ {
+  "id": "R23",
+  "kind": "resume",
+  "text": "Meera Khan\nBengaluru, India\n\n6 years of experience, led teams and projects. I build the pipelines that move and clean data.\nOpen to remote or on-site roles.\n\nSkills: SQL, Airflow, Kafka, Spark, AWS\n\nExperience:\n- Sundial Health (lead, 6 years): led a team; owned systems built with SQL and Airflow.\n",
+  "target": {
+   "family": "data_engineer",
+   "level": "senior",
+   "city": "bengaluru",
+   "open_to_remote": true
+  },
+  "relevant": {
+   "J0035": 2,
+   "J0091": 1,
+   "J0098": 1,
+   "J0119": 1
+  }
+ },
+ {
+  "id": "R24",
+  "kind": "resume",
+  "text": "Arjun Singh\nGurgaon, India\n\n3 years of experience. I turn user problems into product plans.\nOnly looking for on-site roles in Gurgaon.\n\nSkills: Communication skills, Agile, Product Management, A/B testing\n\nExperience:\n- Tidewell (3 years): shipped production work using Communication skills, Agile and Product Management.\n",
+  "target": {
+   "family": "product_manager",
+   "level": "mid",
+   "city": "gurugram",
+   "open_to_remote": false
+  },
+  "relevant": {
+   "J0013": 2,
+   "J0045": 1,
+   "J0055": 1,
+   "J0059": 1,
+   "J0083": 1,
+   "J0096": 1
+  }
+ },
+ {
+  "id": "R25",
+  "kind": "resume",
+  "text": "Ananya Singh\nChennai, India\n\n6 years of experience, led teams and projects. I automate infrastructure and deployments.\nOpen to remote or on-site roles.\n\nSkills: Docker, AWS, Jenkins, Linux, GCP\n\nExperience:\n- Hollowpine (lead, 6 years): led a team; owned systems built with Docker and AWS.\n",
+  "target": {
+   "family": "devops",
+   "level": "senior",
+   "city": "chennai",
+   "open_to_remote": true
+  },
+  "relevant": {
+   "J0008": 1,
+   "J0022": 2,
+   "J0070": 1,
+   "J0098": 1,
+   "J0106": 2
+  }
+ },
+ {
+  "id": "R26",
+  "kind": "resume",
+  "text": "Isha Singh\nNew Delhi, India\n\n3 years of experience. I write the server code that powers web products.\nOpen to remote or on-site roles.\n\nSkills: Redis, Java, REST APIs, System Design\n\nExperience:\n- Zestbyte (3 years): shipped production work using Redis, Java and REST APIs.\n",
+  "target": {
+   "family": "backend",
+   "level": "mid",
+   "city": "delhi",
+   "open_to_remote": true
+  },
+  "relevant": {
+   "J0000": 2,
+   "J0028": 2,
+   "J0064": 1,
+   "J0091": 1,
+   "J0098": 1,
+   "J0126": 2
+  }
+ },
+ {
+  "id": "R27",
+  "kind": "resume",
+  "text": "Rohan Das\nMumbai, India\n\n2 years of experience. I turn user problems into product plans.\nOpen to remote or on-site roles.\n\nSkills: Agile, SQL, Product Management, A/B testing\n\nExperience:\n- Saffron Systems (2 years): shipped production work using Agile, SQL and Product Management.\n",
+  "target": {
+   "family": "product_manager",
+   "level": "mid",
+   "city": "mumbai",
+   "open_to_remote": true
+  },
+  "relevant": {
+   "J0013": 1,
+   "J0055": 2,
+   "J0073": 1,
+   "J0083": 1,
+   "J0097": 1,
+   "J0110": 1,
+   "J0115": 1,
+   "J0129": 1,
+   "J0139": 1
+  }
+ },
+ {
+  "id": "R28",
+  "kind": "resume",
+  "text": "Sara Das\nMumbai, India\n\nRecent graduate (fresher). I monitor networks for threats.\nOnly looking for on-site roles in Mumbai.\n\nSkills: SIEM, Linux, Network Security, Python, Penetration Testing, AWS\n\nInternship (6 months): worked with SIEM and Linux.\nProjects:\n- Personal project using Network Security.\n",
+  "target": {
+   "family": "security",
+   "level": "entry",
+   "city": "mumbai",
+   "open_to_remote": false
+  },
+  "relevant": {
+   "J0036": 1,
+   "J0053": 2,
+   "J0095": 1,
+   "J0123": 1,
+   "J0137": 2
+  }
+ },
+ {
+  "id": "R29",
+  "kind": "resume",
+  "text": "Vihaan Sharma\nMumbai, India\n\nRecent graduate (fresher). I monitor networks for threats.\nOpen to remote or on-site roles.\n\nSkills: SIEM, Python, Linux, Penetration Testing, Network Security, AWS\n\nInternship (6 months): worked with SIEM and Python.\nProjects:\n- Personal project using Linux.\n",
+  "target": {
+   "family": "security",
+   "level": "entry",
+   "city": "mumbai",
+   "open_to_remote": true
+  },
+  "relevant": {
+   "J0036": 1,
+   "J0053": 2,
+   "J0067": 1,
+   "J0081": 1,
+   "J0095": 1,
+   "J0123": 2,
+   "J0137": 2
+  }
+ },
+ {
+  "id": "R30",
+  "kind": "resume",
+  "text": "Vihaan Nair\nNoida, India\n\n4 years of experience. I train models and test hypotheses on real data.\nOpen to remote or on-site roles.\n\nSkills: Machine Learning, SQL, Statistics, PyTorch\n\nExperience:\n- Lumora (4 years): shipped production work using Machine Learning, SQL and Statistics.\n",
+  "target": {
+   "family": "data_scientist",
+   "level": "mid",
+   "city": "noida",
+   "open_to_remote": true
+  },
+  "relevant": {
+   "J0004": 2,
+   "J0018": 1,
+   "J0020": 1,
+   "J0032": 2,
+   "J0034": 1,
+   "J0045": 1,
+   "J0046": 1,
+   "J0047": 1,
+   "J0059": 1,
+   "J0060": 1,
+   "J0061": 1,
+   "J0073": 1,
+   "J0088": 2,
+   "J0102": 2,
+   "J0129": 1,
+   "J0130": 1,
+   "J0144": 1
+  }
+ },
+ {
+  "id": "R31",
+  "kind": "resume",
+  "text": "Isha Nair\nMumbai, India\n\n7 years of experience, led teams and projects. I keep servers and deployments running smoothly.\nOpen to remote or on-site roles.\n\nSkills: AWS, Linux, Bash, Terraform, Azure\n\nExperience:\n- Brightloop (lead, 7 years): led a team; owned systems built with AWS and Linux.\n",
+  "target": {
+   "family": "devops",
+   "level": "senior",
+   "city": "mumbai",
+   "open_to_remote": true
+  },
+  "relevant": {
+   "J0008": 1,
+   "J0022": 2,
+   "J0098": 1,
+   "J0106": 2
+  }
+ },
+ {
+  "id": "R32",
+  "kind": "resume",
+  "text": "Ananya Nair\nMumbai, India\n\n3 years of experience. I make Android and cross-platform mobile apps.\nOpen to remote or on-site roles.\n\nSkills: Java, Android, React Native, Kotlin, REST APIs\n\nExperience:\n- Fernhill Digital (3 years): shipped production work using Java, Android and React Native.\n",
+  "target": {
+   "family": "mobile",
+   "level": "mid",
+   "city": "mumbai",
+   "open_to_remote": true
+  },
+  "relevant": {
+   "J0001": 1,
+   "J0023": 2,
+   "J0037": 1,
+   "J0051": 2,
+   "J0079": 1,
+   "J0107": 1,
+   "J0121": 1,
+   "J0135": 1,
+   "J0149": 1
+  }
+ },
+ {
+  "id": "R33",
+  "kind": "resume",
+  "text": "Meera Nair\nHyderabad, India\n\nRecent graduate (fresher). I like working on the systems behind an app: APIs, databases and queues.\nOpen to remote or on-site roles.\n\nSkills: Spring Boot, Django, Python, Microservices, MongoDB, k8s\n\nInternship (6 months): worked with Spring Boot and Django.\nProjects:\n- Personal project using Python.\n",
+  "target": {
+   "family": "backend",
+   "level": "entry",
+   "city": "hyderabad",
+   "open_to_remote": true
+  },
+  "relevant": {
+   "J0000": 1,
+   "J0014": 1,
+   "J0042": 1,
+   "J0056": 1,
+   "J0133": 1,
+   "J0140": 2,
+   "J0147": 1
+  }
+ },
+ {
+  "id": "R34",
+  "kind": "resume",
+  "text": "Diya Das\nNoida, India\n\n3 years of experience. I build apps for phones.\nOpen to remote or on-site roles.\n\nSkills: Java, Kotlin, Flutter, Android, React Native, Git\n\nExperience:\n- Cobaltine (3 years): shipped production work using Java, Kotlin and Flutter.\n",
+  "target": {
+   "family": "mobile",
+   "level": "mid",
+   "city": "noida",
+   "open_to_remote": true
+  },
+  "relevant": {
+   "J0001": 1,
+   "J0023": 1,
+   "J0037": 2,
+   "J0051": 2,
+   "J0071": 1,
+   "J0107": 1,
+   "J0121": 1,
+   "J0149": 1
+  }
+ },
+ {
+  "id": "R35",
+  "kind": "resume",
+  "text": "Diya Gupta\nGurgaon, India\n\n4 years of experience. I turn raw business data into dashboards and insights.\nOpen to remote or on-site roles.\n\nSkills: Excel, SQL, Pandas, Spark\n\nExperience:\n- Sundial Health (4 years): shipped production work using Excel, SQL and Pandas.\n",
+  "target": {
+   "family": "data_analyst",
+   "level": "mid",
+   "city": "gurugram",
+   "open_to_remote": true
+  },
+  "relevant": {
+   "J0004": 1,
+   "J0013": 1,
+   "J0017": 1,
+   "J0031": 1,
+   "J0032": 1,
+   "J0045": 2,
+   "J0055": 1,
+   "J0059": 2,
+   "J0073": 2,
+   "J0088": 1,
+   "J0101": 1,
+   "J0102": 1,
+   "J0115": 1,
+   "J0129": 2
+  }
+ },
+ {
+  "id": "R36",
+  "kind": "resume",
+  "text": "Diya Das\nHyderabad, India\n\nFinal-year B.Tech student, looking for an internship. I enjoy owning features across the whole web stack.\nOpen to remote or on-site roles.\n\nSkills: Node.js, SQL, MongoDB, RESTful services, Redis\n\nProjects:\n- Built a college project using Node.js and SQL.\n- Hackathon finalist.\n",
+  "target": {
+   "family": "fullstack",
+   "level": "intern",
+   "city": "hyderabad",
+   "open_to_remote": true
+  },
+  "relevant": {
+   "J0002": 2,
+   "J0015": 1,
+   "J0029": 1,
+   "J0044": 1,
+   "J0058": 2,
+   "J0072": 1,
+   "J0086": 2,
+   "J0113": 1
+  }
+ },
+ {
+  "id": "R37",
+  "kind": "resume",
+  "text": "Sara Sharma\nBangalore, India\n\n5 years of experience, led teams and projects. I process large volumes of data in batch and streaming jobs.\nOpen to remote or on-site roles.\n\nSkills: Kafka, SQL, Python, Docker\n\nExperience:\n- Sundial Health (lead, 5 years): led a team; owned systems built with Kafka and SQL.\n",
+  "target": {
+   "family": "data_engineer",
+   "level": "senior",
+   "city": "bengaluru",
+   "open_to_remote": true
+  },
+  "relevant": {
+   "J0035": 2,
+   "J0091": 1,
+   "J0098": 1,
+   "J0119": 1
+  }
+ },
+ {
+  "id": "R38",
+  "kind": "resume",
+  "text": "Kabir Iyer\nHyderabad, India\n\n6 years of experience, led teams and projects. I take deep learning models from training to production.\nOpen to remote or on-site roles.\n\nSkills: Docker, PyTorch, ML, TensorFlow, Deep Learning, AWS\n\nExperience:\n- Fernhill Digital (lead, 6 years): led a team; owned systems built with Docker and PyTorch.\n",
+  "target": {
+   "family": "ml_engineer",
+   "level": "senior",
+   "city": "hyderabad",
+   "open_to_remote": true
+  },
+  "relevant": {
+   "J0005": 1,
+   "J0075": 1,
+   "J0089": 2,
+   "J0117": 1
+  }
+ },
+ {
+  "id": "R39",
+  "kind": "resume",
+  "text": "Rohan Reddy\nBangalore, India\n\n7 years of experience, led teams and projects. I process large volumes of data in batch and streaming jobs.\nOpen to remote or on-site roles.\n\nSkills: Python, SQL, Spark, Airflow, Kafka, Docker\n\nExperience:\n- Pinecrest Tech (lead, 7 years): led a team; owned systems built with Python and SQL.\n",
+  "target": {
+   "family": "data_engineer",
+   "level": "senior",
+   "city": "bengaluru",
+   "open_to_remote": true
+  },
+  "relevant": {
+   "J0035": 2,
+   "J0091": 1,
+   "J0098": 1,
+   "J0119": 1
+  }
+ },
+ {
+  "id": "Q00",
+  "kind": "query",
+  "text": "fresher MERN developer jobs in Gurugram, remote is fine",
+  "target": {
+   "family": "fullstack",
+   "level": "entry",
+   "city": "gurugram",
+   "open_to_remote": true
+  },
+  "relevant": {
+   "J0072": 1,
+   "J0085": 1,
+   "J0086": 1,
+   "J0100": 2,
+   "J0114": 1,
+   "J0142": 1
+  }
+ },
+ {
+  "id": "Q01",
+  "kind": "query",
+  "text": "API developer lead role, 6 years experience, Gurugram, remote is fine",
+  "target": {
+   "family": "backend",
+   "level": "senior",
+   "city": "gurugram",
+   "open_to_remote": true
+  },
+  "relevant": {
+   "J0000": 1,
+   "J0008": 1,
+   "J0022": 1,
+   "J0028": 1,
+   "J0030": 1,
+   "J0070": 1,
+   "J0098": 2,
+   "J0106": 1,
+   "J0119": 1,
+   "J0126": 1,
+   "J0128": 1
+  }
+ },
+ {
+  "id": "Q02",
+  "kind": "query",
+  "text": "entry level predictive modelling role Gurugram, remote is fine",
+  "target": {
+   "family": "data_scientist",
+   "level": "entry",
+   "city": "gurugram",
+   "open_to_remote": true
+  },
+  "relevant": {
+   "J0004": 1,
+   "J0017": 1,
+   "J0018": 2,
+   "J0032": 1,
+   "J0048": 1,
+   "J0060": 2,
+   "J0074": 1,
+   "J0076": 1,
+   "J0088": 1,
+   "J0101": 1,
+   "J0102": 1,
+   "J0103": 1,
+   "J0116": 1
+  }
+ },
+ {
+  "id": "Q03",
+  "kind": "query",
+  "text": "entry level ML engineer role Mumbai, remote is fine",
+  "target": {
+   "family": "ml_engineer",
+   "level": "entry",
+   "city": "mumbai",
+   "open_to_remote": true
+  },
+  "relevant": {
+   "J0019": 1,
+   "J0033": 2,
+   "J0048": 1,
+   "J0060": 1,
+   "J0076": 1,
+   "J0103": 1,
+   "J0116": 1,
+   "J0131": 1,
+   "J0145": 1
+  }
+ },
+ {
+  "id": "Q04",
+  "kind": "query",
+  "text": "internship for a student in DevOps, Gurugram, remote is fine",
+  "target": {
+   "family": "devops",
+   "level": "intern",
+   "city": "gurugram",
+   "open_to_remote": true
+  },
+  "relevant": {
+   "J0011": 1,
+   "J0050": 1,
+   "J0067": 1,
+   "J0078": 2,
+   "J0109": 1,
+   "J0112": 1,
+   "J0120": 2,
+   "J0134": 1,
+   "J0148": 2
+  }
+ },
+ {
+  "id": "Q05",
+  "kind": "query",
+  "text": "data analyst internship in Pune, remote is fine",
+  "target": {
+   "family": "data_analyst",
+   "level": "intern",
+   "city": "pune",
+   "open_to_remote": true
+  },
+  "relevant": {
+   "J0003": 2,
+   "J0074": 1,
+   "J0087": 1,
+   "J0143": 1
+  }
+ },
+ {
+  "id": "Q06",
+  "kind": "query",
+  "text": "business analytics job for a recent graduate, Gurgaon, remote is fine",
+  "target": {
+   "family": "data_analyst",
+   "level": "entry",
+   "city": "gurugram",
+   "open_to_remote": true
+  },
+  "relevant": {
+   "J0003": 1,
+   "J0017": 2,
+   "J0018": 1,
+   "J0045": 1,
+   "J0059": 1,
+   "J0060": 1,
+   "J0073": 1,
+   "J0087": 1,
+   "J0097": 1,
+   "J0101": 2,
+   "J0129": 1,
+   "J0139": 1,
+   "J0143": 1
+  }
+ },
+ {
+  "id": "Q07",
+  "kind": "query",
+  "text": "software testing role with 3 years experience in Mumbai, remote is fine",
+  "target": {
+   "family": "qa",
+   "level": "mid",
+   "city": "mumbai",
+   "open_to_remote": true
+  },
+  "relevant": {
+   "J0000": 1,
+   "J0010": 1,
+   "J0024": 1,
+   "J0038": 1,
+   "J0052": 1,
+   "J0066": 1,
+   "J0080": 1,
+   "J0108": 2,
+   "J0122": 1
+  }
+ },
+ {
+  "id": "Q08",
+  "kind": "query",
+  "text": "ETL pipelines internship in Mumbai, remote is fine",
+  "target": {
+   "family": "data_engineer",
+   "level": "intern",
+   "city": "mumbai",
+   "open_to_remote": true
+  },
+  "relevant": {
+   "J0021": 2,
+   "J0063": 1,
+   "J0074": 1
+  }
+ },
+ {
+  "id": "Q09",
+  "kind": "query",
+  "text": "full stack job for a recent graduate, Gurgaon, remote is fine",
+  "target": {
+   "family": "fullstack",
+   "level": "entry",
+   "city": "gurugram",
+   "open_to_remote": true
+  },
+  "relevant": {
+   "J0072": 1,
+   "J0085": 1,
+   "J0086": 1,
+   "J0100": 2,
+   "J0114": 1,
+   "J0142": 1
+  }
+ },
+ {
+  "id": "Q10",
+  "kind": "query",
+  "text": "senior Android developer positions in Mumbai, remote is fine",
+  "target": {
+   "family": "mobile",
+   "level": "senior",
+   "city": "mumbai",
+   "open_to_remote": true
+  },
+  "relevant": {
+   "J0009": 1,
+   "J0023": 1,
+   "J0051": 1,
+   "J0079": 2,
+   "J0135": 2
+  }
+ },
+ {
+  "id": "Q11",
+  "kind": "query",
+  "text": "DevOps lead role, 6 years experience, Mumbai, remote is fine",
+  "target": {
+   "family": "devops",
+   "level": "senior",
+   "city": "mumbai",
+   "open_to_remote": true
+  },
+  "relevant": {
+   "J0008": 1,
+   "J0022": 2,
+   "J0098": 1,
+   "J0106": 2
+  }
+ },
+ {
+  "id": "Q12",
+  "kind": "query",
+  "text": "senior Android developer positions in Mumbai, remote is fine",
+  "target": {
+   "family": "mobile",
+   "level": "senior",
+   "city": "mumbai",
+   "open_to_remote": true
+  },
+  "relevant": {
+   "J0009": 1,
+   "J0023": 1,
+   "J0051": 1,
+   "J0079": 2,
+   "J0135": 2
+  }
+ },
+ {
+  "id": "Q13",
+  "kind": "query",
+  "text": "ETL pipelines lead role, 6 years experience, Bengaluru, remote is fine",
+  "target": {
+   "family": "data_engineer",
+   "level": "senior",
+   "city": "bengaluru",
+   "open_to_remote": true
+  },
+  "relevant": {
+   "J0035": 2,
+   "J0091": 1,
+   "J0098": 1,
+   "J0119": 1
+  }
+ },
+ {
+  "id": "Q14",
+  "kind": "query",
+  "text": "fresher ETL pipelines jobs in Hyderabad, remote is fine",
+  "target": {
+   "family": "data_engineer",
+   "level": "entry",
+   "city": "hyderabad",
+   "open_to_remote": true
+  },
+  "relevant": {
+   "J0060": 1,
+   "J0063": 1,
+   "J0091": 1,
+   "J0133": 2,
+   "J0140": 1,
+   "J0147": 2
+  }
+ },
+ {
+  "id": "Q15",
+  "kind": "query",
+  "text": "predictive modelling role with 3 years experience in Pune, remote is fine",
+  "target": {
+   "family": "data_scientist",
+   "level": "mid",
+   "city": "pune",
+   "open_to_remote": true
+  },
+  "relevant": {
+   "J0004": 1,
+   "J0020": 1,
+   "J0032": 2,
+   "J0060": 1,
+   "J0073": 1,
+   "J0088": 1,
+   "J0102": 1,
+   "J0104": 1,
+   "J0129": 1,
+   "J0130": 1
+  }
+ },
+ {
+  "id": "Q16",
+  "kind": "query",
+  "text": "cyber security intern roles, Gurugram or remote",
+  "target": {
+   "family": "security",
+   "level": "intern",
+   "city": "gurugram",
+   "open_to_remote": true
+  },
+  "relevant": {
+   "J0011": 2,
+   "J0025": 1,
+   "J0067": 2,
+   "J0078": 1,
+   "J0109": 2,
+   "J0120": 1,
+   "J0123": 1,
+   "J0148": 1
+  }
+ },
+ {
+  "id": "Q17",
+  "kind": "query",
+  "text": "React UI developer internship in Chennai, remote is fine",
+  "target": {
+   "family": "frontend",
+   "level": "intern",
+   "city": "chennai",
+   "open_to_remote": true
+  },
+  "relevant": {
+   "J0015": 2,
+   "J0029": 2,
+   "J0086": 1,
+   "J0099": 1,
+   "J0113": 1,
+   "J0127": 2
+  }
+ },
+ {
+  "id": "Q18",
+  "kind": "query",
+  "text": "entry level ML engineer role Chennai, remote is fine",
+  "target": {
+   "family": "ml_engineer",
+   "level": "entry",
+   "city": "chennai",
+   "open_to_remote": true
+  },
+  "relevant": {
+   "J0019": 1,
+   "J0033": 1,
+   "J0048": 1,
+   "J0060": 1,
+   "J0076": 1,
+   "J0103": 1,
+   "J0131": 1,
+   "J0145": 2
+  }
+ },
+ {
+  "id": "Q19",
+  "kind": "query",
+  "text": "LLM / GenAI engineer role with 3 years experience in Mumbai, remote is fine",
+  "target": {
+   "family": "llm_engineer",
+   "level": "mid",
+   "city": "mumbai",
+   "open_to_remote": true
+  },
+  "relevant": {
+   "J0000": 1,
+   "J0020": 2,
+   "J0032": 1,
+   "J0034": 1,
+   "J0048": 1,
+   "J0062": 1,
+   "J0076": 1,
+   "J0104": 1,
+   "J0118": 1,
+   "J0146": 2
+  }
+ }
+]

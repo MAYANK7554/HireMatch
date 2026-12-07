@@ -1,0 +1,10 @@
+Isha Sharma
+Hyderabad, India
+
+6 years of experience, led teams and projects. I enjoy owning features across the whole web stack.
+Open to remote or on-site roles.
+
+Skills: Node.js, MongoDB, REST APIs, Docker
+
+Experience:
+- Saffron Systems (lead, 6 years): led a team; owned systems built with Node.js and MongoDB.

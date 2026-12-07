@@ -1,0 +1,19 @@
+.env
+index/
+index_sample/
+.cache/
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+data/*.csv
+# OS / editor
+.DS_Store
+.vscode/
+# React website: installed packages and build output
+frontend/node_modules/
+frontend/dist/
+
+# keep the real-jobs sample so the deployed app has data
+!data/naukri_jobs.csv
