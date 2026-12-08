@@ -6,9 +6,10 @@ const BASE = import.meta.env.VITE_API_URL || "";
 async function request(path, options = {}) {
   let res;
   try {
-    res = await fetch(BASE + path, options);
-  } catch {
-    throw new Error("Can't reach the server. Is the API running?");
+    res = await fetch(BASE + path, { ...options, signal: AbortSignal.timeout(90000) });
+  } catch (error) {
+    if (error.name === "TimeoutError" || error.name === "AbortError") throw new Error("The server took too long to respond. It may be starting up; please try again.");
+    throw new Error("Can't reach the server. It may be starting up; please try again.");
   }
   if (!res.ok) {
     // FastAPI sends errors as {"detail": "message"} or, for bad input, {"detail": [{msg: ...}]}
