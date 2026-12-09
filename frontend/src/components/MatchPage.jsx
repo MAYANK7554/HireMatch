@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import { api } from "../api";
+import { api, useServerStatus } from "../api";
 import JobCard from "./JobCard";
 import { Alert, Card, Expander, FileUpload, inputClass } from "./ui";
 
@@ -13,6 +13,7 @@ export default function MatchPage({ settings }) {
   const [warning, setWarning] = useState("");
   const [result, setResult] = useState(null); // { profile, results }
   const resultsRef = useRef(null);
+  const { status: server } = useServerStatus();
 
   useEffect(() => {
     api.samples().then(setSamples).catch(() => setSamples([]));
@@ -108,7 +109,11 @@ export default function MatchPage({ settings }) {
       {/* ------------------------------------------------ results */}
       <section ref={resultsRef} className="scroll-mt-4 space-y-4 lg:col-span-3" aria-live="polite" aria-busy={loading}>
         {error && <Alert>{error}</Alert>}
-        {loading && <Spinner text="Reading your resume, searching and ranking..." />}
+        {loading && (
+          <Spinner
+            text={server === "ready" ? "Reading your resume, searching and ranking..." : "Waiting for the server to start, then searching..."}
+          />
+        )}
         {!result && !loading && <EmptyState />}
         {result && !loading && (
           <>
