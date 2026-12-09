@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { api } from "./api";
+import { api, retryServer, useServerStatus } from "./api";
 import MatchPage from "./components/MatchPage";
 import AgentChat from "./components/AgentChat";
 import EvalPage from "./components/EvalPage";
@@ -21,7 +21,10 @@ export default function App() {
   const [settings, setSettings] = useState(DEFAULT_SETTINGS);
 
   useEffect(() => {
-    api.info().then(setInfo).catch((e) => setError(e.message));
+    api.info().then((i) => {
+      setInfo(i);
+      setError("");
+    }).catch((e) => setError(e.message));
   }, []);
 
   return (
@@ -58,6 +61,7 @@ export default function App() {
           </nav>
 
           <div className="mt-8">
+            <ServerStatus />
             {error && (
               <div className="mb-6">
                 <Alert>{error}</Alert>
@@ -78,4 +82,45 @@ export default function App() {
       </main>
     </div>
   );
+}
+
+// Shown while the free server is waking up, so a slow first load doesn't look broken.
+function ServerStatus() {
+  const { status, since } = useServerStatus();
+  const [, tick] = useState(0);
+  useEffect(() => {
+    if (status !== "waking") return;
+    const t = setInterval(() => tick((n) => n + 1), 1000);
+    return () => clearInterval(t);
+  }, [status]);
+
+  if (status === "waking") {
+    const secs = Math.round((Date.now() - since) / 1000);
+    return (
+      <div className="mb-6">
+        <Alert kind="info">
+          <span className="flex items-center gap-3">
+            <span className="size-4 shrink-0 animate-spin rounded-full border-2 border-sky-700 border-t-transparent" aria-hidden />
+            <span>
+              <b>Starting up the server…</b> It sleeps when nobody is using it, so the first visit takes about a
+              minute ({secs} s so far). You can add your resume meanwhile; your search will run as soon as it's ready.
+            </span>
+          </span>
+        </Alert>
+      </div>
+    );
+  }
+  if (status === "down") {
+    return (
+      <div className="mb-6">
+        <Alert>
+          The server isn't responding right now.{" "}
+          <button type="button" onClick={() => retryServer().then(() => window.location.reload())} className="font-semibold underline">
+            Try again
+          </button>
+        </Alert>
+      </div>
+    );
+  }
+  return null;
 }
