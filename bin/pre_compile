@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+# Heroku (classic Python buildpack) runs this before installing requirements.
+# Like the Dockerfile, skip sentence-transformers: it pulls in PyTorch, which is
+# too big for a 512 MB dyno. The app then uses the light LSA embeddings.
+set -eo pipefail
+echo "-----> Removing sentence-transformers from requirements.txt (LSA mode for Heroku)"
+grep -v '^sentence-transformers' requirements.txt > requirements.heroku.txt
+mv requirements.heroku.txt requirements.txt

@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+# Heroku runs this after installing requirements: build the job index once,
+# at deploy time, so the dyno starts fast. Same command as the Dockerfile.
+set -eo pipefail
+echo "-----> Building the HireMatch index (2,000 Naukri jobs, LSA embeddings)"
+python -m hirematch build --csv data/naukri_jobs.csv --extractor rules --embedder lsa

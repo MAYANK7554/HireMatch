@@ -207,3 +207,13 @@ and the API rejects bad input (blank text, huge or unreadable files) with clear 
 ## Data credit
 
 `data/naukri_jobs.csv` is a random sample of 2,000 real job posts (1,400 software engineering, 600 data science) from the [Naukri jobs dataset](https://huggingface.co/datasets/muhammetakkurt/naukri-jobs-dataset) on Hugging Face, licensed CC BY-NC 4.0 (non-commercial use only).
+
+## Deploy the backend on Heroku
+
+The repo also deploys to Heroku with the classic Python buildpack (no Docker needed):
+`Procfile` starts uvicorn, `bin/pre_compile` drops sentence-transformers (so no PyTorch, like the
+Dockerfile), and `bin/post_compile` builds the 2,000-job index with LSA embeddings at deploy time.
+It runs in about 300 MB, so a Basic dyno (512 MB, always on) is enough.
+
+Config vars to set on the Heroku app: `CORS_ORIGINS` (the frontend's URL), and optionally
+`LLM_BASE_URL`, `LLM_API_KEY`, `LLM_MODEL`. Then point the frontend's `VITE_API_URL` at the Heroku URL.
