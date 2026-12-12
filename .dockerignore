@@ -11,3 +11,7 @@ index
 index_sample
 frontend/node_modules
 frontend/dist
+bin/
+Procfile
+.python-version
+.slugignore
