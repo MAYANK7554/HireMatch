@@ -1,0 +1,24 @@
+# Keeps the free Render backend from going to sleep by pinging it every 10 minutes.
+# Remove this file once the backend runs on an always-on host (e.g. a Heroku Basic dyno).
+name: Keep backend awake
+
+on:
+  schedule:
+    - cron: "*/10 * * * *"   # every 10 minutes (GitHub may run it a few minutes late)
+  workflow_dispatch:          # lets you run it by hand from the Actions tab
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Ping /api/health
+        run: |
+          # Waking a sleeping Render service can take ~1 minute, so allow up to 3 tries of 90 s.
+          for i in 1 2 3; do
+            code=$(curl -s -o /dev/null -w '%{http_code}' --max-time 90 https://hirematch-backend-85oe.onrender.com/api/health || true)
+            echo "attempt $i: HTTP $code"
+            [ "$code" = "200" ] && exit 0
+            sleep 10
+          done
+          echo "Backend did not answer with 200"; exit 1
