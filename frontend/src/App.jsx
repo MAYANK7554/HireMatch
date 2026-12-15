@@ -7,9 +7,9 @@ import Sidebar from "./components/Sidebar";
 import { Alert } from "./components/ui";
 
 const TABS = [
-  { id: "match", label: "Match my resume", icon: "📄" },
-  { id: "agent", label: "Ask the agent", icon: "💬" },
-  { id: "eval", label: "How good is it?", icon: "📊" },
+  { id: "match", label: "Match my resume" },
+  { id: "agent", label: "Ask the agent" },
+  { id: "eval", label: "How good is it?" },
 ];
 
 const DEFAULT_SETTINGS = { topK: 8, rerank: false, explain: false, location: "", remoteOnly: false };
@@ -50,11 +50,10 @@ export default function App() {
                 role="tab"
                 aria-selected={tab === t.id}
                 onClick={() => setTab(t.id)}
-                className={`-mb-px flex items-center gap-2 whitespace-nowrap border-b-2 pb-3 text-[15px] font-medium transition-colors ${
+                className={`-mb-px whitespace-nowrap border-b-2 pb-3 text-[15px] font-medium transition-colors ${
                   tab === t.id ? "border-brand text-brand" : "border-transparent text-ink/70 hover:text-brand"
                 }`}
               >
-                <span aria-hidden>{t.icon}</span>
                 {t.label}
               </button>
             ))}
